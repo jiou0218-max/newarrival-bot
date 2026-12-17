@@ -1,0 +1,40 @@
+name: weekly-new-arrivals
+
+on:
+  schedule:
+    - cron: "10 0 * * 1"   # 매주 월요일 09:10 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Scrape
+        run: python scrape.py
+      - name: Save debug files
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug
+          path: debug/
+          retention-days: 14
+      - name: Commit data
+        if: success()
+        run: |
+          git config user.name "newarrival-bot"
+          git config user.email "newarrival-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: $(TZ=Asia/Seoul date +%F) 신상품 수집"
+          git push
