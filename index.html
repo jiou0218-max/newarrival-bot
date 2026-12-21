@@ -55,6 +55,7 @@
   .tags{position:absolute;left:8px;top:8px;display:flex;gap:4px;flex-wrap:wrap}
   .tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:rgba(255,255,255,.92);border:1px solid var(--line)}
   .tag.new{background:var(--new);color:#fff;border-color:var(--new)}
+  .tag.month{background:var(--accent);color:#fff;border-color:var(--accent)}
   .tag.gone{background:#475467;color:#fff;border-color:#475467}
   .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
   .brandline{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--sub)}
@@ -159,8 +160,8 @@
       </select>
       <input type="search" id="fQ" placeholder="상품명 · 상품코드 · 메모 검색">
       <select id="fSort" title="정렬">
+        <option value="release">최신순 (출시일)</option>
         <option value="recent">최근 발견순</option>
-        <option value="release">출시일 최신순</option>
         <option value="priceAsc">가격 낮은순</option>
         <option value="priceDesc">가격 높은순</option>
         <option value="name">이름순</option>
@@ -217,6 +218,8 @@
   function $(id){ return document.getElementById(id); }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function won(p){ return p == null ? '가격 정보 없음' : p.toLocaleString('ko-KR') + '원'; }
+  function thisMonth(){ return new Date(Date.now() + 9 * 36e5).toISOString().slice(0,7); } // 한국 시간 기준 YYYY-MM
+  function isThisMonth(it){ return !!it.release && it.release.slice(0,7) === thisMonth(); }
   function relText(r){ return r ? r.replace(/-/g, '.') : ''; }
   function brandLabel(b){ return b === 'NEW ERA' ? '뉴에라' : b; }
   function md(d){ if(!d) return ''; var p = d.slice(0,10).split('-'); return (+p[1]) + '/' + (+p[2]); }
@@ -291,7 +294,7 @@
     var cur = $('fRel').value, months = {}, none = 0;
     items.forEach(function(it){ if(it.release) months[it.release.slice(0,7)] = (months[it.release.slice(0,7)] || 0) + 1; else none++; });
     var keys = Object.keys(months).sort().reverse();
-    $('fRel').innerHTML = '<option value="">전체 출시 시기</option>' +
+    $('fRel').innerHTML = '<option value="">전체 출시 시기</option><option value="month">이번 달 출시 (' + thisMonth().slice(5).replace(/^0/, '') + '월)</option>' +
       '<option value="30d">최근 30일 출시</option><option value="90d">최근 90일 출시</option>' +
       keys.map(function(k){ var p = k.split('-'); return '<option value="' + k + '">' + p[0] + '년 ' + (+p[1]) + '월 출시 (' + months[k] + ')</option>'; }).join('') +
       (none ? '<option value="none">출시일 미확인 (' + none + ')</option>' : '');
@@ -326,7 +329,8 @@
       if(f.week && it.week !== f.week) return false;
       if(f.brand && it.brand !== f.brand) return false;
       if(f.cat && it.category !== f.cat) return false;
-      if(f.rel === 'none'){ if(it.release) return false; }
+      if(f.rel === 'month'){ if(!isThisMonth(it)) return false; }
+      else if(f.rel === 'none'){ if(it.release) return false; }
       else if(f.rel === '30d' || f.rel === '90d'){
         if(!it.release) return false;
         var lim = f.rel === '30d' ? 30 : 90, days = relDays(it.release);
@@ -351,7 +355,7 @@
     });
     var cmp = {
       recent: function(a, b){ return (b.firstSeen || '').localeCompare(a.firstSeen || '') || (a.baseline - b.baseline) || a._i - b._i; },
-      release: function(a, b){ return (b.release || '').localeCompare(a.release || '') || a._i - b._i; },
+      release: function(a, b){ return (b.release || '').localeCompare(a.release || '') || (b.firstSeen || '').localeCompare(a.firstSeen || '') || a._i - b._i; },
       priceAsc: function(a, b){ return (a.price == null ? 1e12 : a.price) - (b.price == null ? 1e12 : b.price); },
       priceDesc: function(a, b){ return (b.price || 0) - (a.price || 0); },
       name: function(a, b){ return a.name.localeCompare(b.name, 'ko'); }
@@ -362,7 +366,7 @@
 
   function cardHtml(it){
     var s = st(it.id), ne = it.brand === 'NEW ERA';
-    var tags = (it.baseline ? '' : '<span class="tag new">NEW</span>') + (isGone(it) ? '<span class="tag gone">목록에서 내려감</span>' : '');
+    var tags = (it.baseline ? '' : '<span class="tag new">NEW</span>') + (isThisMonth(it) ? '<span class="tag month">이달 출시</span>' : '') + (isGone(it) ? '<span class="tag gone">목록에서 내려감</span>' : '');
     var img = it.img
       ? '<span class="noimg">이미지 없음</span><img loading="lazy" referrerpolicy="no-referrer" src="' + esc(it.img) + '" alt="' + esc(it.name) + '" onerror="this.remove()">'
       : '<span class="noimg">이미지 없음</span>';
@@ -402,13 +406,16 @@
     var w = lastRun ? lastRun.week : '';
     var thisWeek = items.filter(function(it){ return it.week === w && !it.baseline; });
     var mlb = thisWeek.filter(function(it){ return it.brand === 'MLB'; }).length;
-    var unchecked = items.filter(function(it){ return !it.baseline && !st(it.id).c && !st(it.id).a; }).length;
     var starred = items.filter(function(it){ return st(it.id).s; }).length;
+    var month = items.filter(function(it){ return isThisMonth(it) && !st(it.id).a; });
+    var mMlb = month.filter(function(it){ return it.brand === 'MLB'; }).length;
+    var mUnchecked = month.filter(function(it){ return !st(it.id).c; }).length;
+    var mLabel = (+thisMonth().slice(5)) + '월';
     var stats = [
-      {l:'이번 주 신규', v:thisWeek.length, go:{week:w, status:'new'}},
-      {l:'MLB 신규 (이번 주)', v:mlb, go:{week:w, status:'new', brand:'MLB'}},
-      {l:'뉴에라 신규 (이번 주)', v:thisWeek.length - mlb, go:{week:w, status:'new', brand:'NEW ERA'}},
-      {l:'미확인 신규 (전체)', v:unchecked, go:{status:'unchecked', base:false}},
+      {l:'이번 달 출시 (' + mLabel + ')', v:month.length, sub:'미확인 ' + mUnchecked, go:{rel:'month'}},
+      {l:'MLB 이번 달 출시', v:mMlb, go:{rel:'month', brand:'MLB'}},
+      {l:'뉴에라 이번 달 출시', v:month.length - mMlb, go:{rel:'month', brand:'NEW ERA'}},
+      {l:'이번 주 새로 등록', v:thisWeek.length, sub:'MLB ' + mlb + ' · 뉴에라 ' + (thisWeek.length - mlb), go:{week:w, status:'new'}},
       {l:'누적 상품', v:items.length, sub:'관심 ' + starred, go:{}}
     ];
     $('stats').innerHTML = stats.map(function(s, i){
@@ -503,7 +510,7 @@
   function writeHash(){
     var f = getFilters(), p = [];
     ['week','brand','cat','rel','status','q'].forEach(function(k){ if(f[k]) p.push(k + '=' + encodeURIComponent(f[k])); });
-    if(f.sort !== 'recent') p.push('sort=' + f.sort);
+    if(f.sort !== 'release') p.push('sort=' + f.sort);
     if(!f.base) p.push('base=0');
     history.replaceState(null, '', p.length ? '#' + p.join('&') : location.pathname + location.search);
   }
@@ -525,7 +532,7 @@
   $('fBrand').onchange = function(){ buildCatOptions(); render(); };
   var qT; $('fQ').oninput = function(){ clearTimeout(qT); qT = setTimeout(function(){ render(); }, 200); };
   $('moreBtn').onclick = function(){ shown += PAGE; render(true); };
-  $('resetBtn').onclick = function(){ setFilters({}); $('fSort').value = 'recent'; render(); };
+  $('resetBtn').onclick = function(){ setFilters({}); $('fSort').value = 'release'; render(); };
   $('reloadBtn').onclick = function(){ init(); toast('새로 불러왔어요'); };
 
   $('grid').addEventListener('click', function(e){
