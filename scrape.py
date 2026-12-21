@@ -1,9 +1,10 @@
 """MLB 코리아 · 뉴에라 코리아 신상품 수집기
 GitHub Actions에서 매주 실행 → data/latest.json, data/history/YYYY-MM-DD.json 저장
 """
-import json, re, sys, datetime as dt
+import json, re, sys, time, datetime as dt
+import urllib.request
 from pathlib import Path
-from urllib.parse import urljoin, urlparse, parse_qs
+from urllib.parse import urljoin, urlparse, parse_qs, urlencode, unquote_plus
 from playwright.sync_api import sync_playwright
 
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -26,6 +27,69 @@ PRODUCT_HREF = re.compile(r"(/product|/goods|shopdetail\.html|branduid=|/product
 PRICE = re.compile(r"(\d{1,3}(?:,\d{3})+)\s*원?")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+NE_PAGES = 2  # 뉴에라: 카테고리별 최신순 40개 × 2페이지 = 최근 80개
+
+
+def with_retry(fn, label, tries=3, waits=(15, 45)):
+    """일시 장애 대비: 실패하면 간격을 두고 재시도"""
+    for i in range(tries):
+        try:
+            return fn()
+        except Exception as e:
+            if i == tries - 1:
+                raise
+            print(f"  재시도 {i + 1}/{tries - 1} [{label}] {type(e).__name__}: {e}"[:250])
+            time.sleep(waits[min(i, len(waits) - 1)])
+
+
+def http_get(url, referer, timeout=30):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": UA, "Referer": referer, "X-Requested-With": "XMLHttpRequest",
+        "Accept": "application/json, text/javascript, */*; q=0.01", "Accept-Language": "ko-KR,ko;q=0.9",
+    })
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def scrape_newera(t):
+    """뉴에라(메이크샵): 목록 페이지가 내부적으로 부르는 product_list.action.html을 직접 호출.
+    브라우저 불필요, sort=regdate(최신순)로 최근 등록 상품부터 받음."""
+    xcode = parse_qs(urlparse(t["url"]).query)["xcode"][0]
+    items = []
+    for pg in range(1, NE_PAGES + 1):
+        api = f"{NE}/shop/product_list.action.html?" + urlencode({
+            "action_mode": "get_list", "page": pg, "xcode": xcode, "mcode": "", "scode": "",
+            "type": "P", "sort": "regdate", "is_list_buy": "8",
+        })
+        data = json.loads(with_retry(lambda: http_get(api, t["url"]), f"NE {xcode} p{pg}"))
+        cards = {}  # branduid → (이름, 이미지) : html 카드에서 추출
+        for block in (data.get("html") or "").split('class="itemList"')[1:]:
+            m = re.search(r"branduid=(\d+)", block)
+            if not m:
+                continue
+            im = re.search(r'data-frz-src="([^"]+)"', block) or re.search(r'<img[^>]+src="([^"]+/shopimages/[^"]+)"', block)
+            nm = re.search(r'class="prd-name">\s*(.*?)\s*</div>', block, re.S)
+            cards.setdefault(m.group(1), (
+                re.sub(r"<[^>]+>|\s+", " ", nm.group(1)).strip() if nm else "",
+                urljoin("https:", im.group(1)) if im else "",
+            ))
+        rows = data.get("list") or [{"uid": u, "name": "", "price": ""} for u in cards]
+        for p in rows:
+            uid = str(p.get("uid", "")).strip()
+            if not uid:
+                continue
+            name = unquote_plus(p.get("name") or "").strip() or cards.get(uid, ("", ""))[0]
+            price = str(p.get("price") or "").replace(",", "")
+            items.append({
+                "id": f"ne-{uid}", "brand": t["brand"], "category": t["category"],
+                "name": name, "price": int(price) if price.isdigit() else None,
+                "url": f"{NE}/shop/shopdetail.html?branduid={uid}&xcode={xcode}",
+                "img": cards.get(uid, ("", ""))[1],
+            })
+        if data.get("is_page_end"):
+            break
+    SAMPLES[t["url"]] = items[:3]
+    return [i for i in items if i["name"]]
 
 
 def product_id(brand, url):
@@ -224,27 +288,75 @@ def discover_mlb_new(page):
     return found
 
 
+def update_products(result, src_by_id, now):
+    """누적 DB(data/products.json) 갱신 → 이번 실행의 신규 상품 ID 목록 반환.
+    - 처음 보는 상품 ID만 신규. firstSeen·week(그 주 월요일) 부여
+    - 한 번도 수집에 성공한 적 없는 페이지(첫 실행, 새로 발견된 카테고리, 장애 후 첫 성공)의
+      상품은 baseline=true로 등록 → 메일·신규 집계에서 제외"""
+    path = OUT / "products.json"
+    db = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    products = db.get("products", {})
+    based = set(db.get("baselined_sources", []))
+    today = now.date().isoformat()
+    week = (now.date() - dt.timedelta(days=now.weekday())).isoformat()
+
+    new_ids = []
+    for it in result["items"]:
+        rec = products.get(it["id"])
+        if rec:
+            for k in ("name", "price", "url", "img"):
+                if it.get(k) not in (None, ""):
+                    rec[k] = it[k]
+            rec["lastSeen"] = today
+            continue
+        baseline = src_by_id.get(it["id"]) not in based
+        products[it["id"]] = {**it, "week": week, "firstSeen": today, "lastSeen": today, "baseline": baseline}
+        if not baseline:
+            new_ids.append(it["id"])
+
+    runs = db.get("runs", [])
+    runs.append({"runAt": result["run_at"], "week": week, "newCount": len(new_ids),
+                 "newIds": new_ids, "sources": result["sources"]})
+    db = {
+        "updated_at": result["run_at"],
+        "baselined_sources": sorted(based | {s["url"] for s in result["sources"] if s["ok"]}),
+        "runs": runs[-60:],
+        "products": products,
+    }
+    path.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+    return new_ids
+
+
 def main():
     now = dt.datetime.now(KST)
-    sources, all_items = [], {}
+    sources, all_items, src_by_id = [], {}, {}
     net_log = []
+    ne_down = ""  # 뉴에라 접속 자체가 안 되면 나머지 페이지는 바로 실패 처리 (시간 낭비 방지)
     with sync_playwright() as p:
         browser = p.chromium.launch()
         ctx = browser.new_context(user_agent=UA, locale="ko-KR", viewport={"width": 1440, "height": 1000})
         page = ctx.new_page()
         targets = TARGETS + discover_mlb_new(page)
         for t in targets:
-            rec = {"ok": False, "count": 0, "error": ""}
+            rec = {k: v for k, v in t.items() if k != "auto_name"} | {"ok": False, "count": 0, "error": ""}
             try:
-                items = scrape_target(page, t, net_log)
-                rec = {k: v for k, v in t.items() if k != "auto_name"} | rec
+                if t["brand"] == "NEW ERA":
+                    if ne_down:
+                        raise RuntimeError(f"앞 페이지 접속 실패로 건너뜀 ({ne_down})")
+                    items = scrape_newera(t)
+                else:
+                    items = with_retry(lambda: scrape_target(page, t, net_log), t["category"], waits=(10, 30))
+                rec["category"] = t["category"]  # MLB 자동 탐색은 페이지 제목으로 바뀜
                 for it in items:
-                    all_items.setdefault(it["id"], it)
+                    if it["id"] not in all_items:
+                        all_items[it["id"]] = it
+                        src_by_id[it["id"]] = t["url"]
                 rec.update(ok=bool(items), count=len(items),
                            error="" if items else "상품 0개 (차단 또는 페이지 구조 변경 가능)")
             except Exception as e:
-                rec = {k: v for k, v in t.items() if k != "auto_name"} | rec
                 rec["error"] = f"{type(e).__name__}: {e}"[:300]
+                if t["brand"] == "NEW ERA" and not ne_down and isinstance(e, (OSError, TimeoutError)):
+                    ne_down = type(e).__name__
             print(f"[{rec['brand']}] {rec['category']}: {rec['count']}개 {rec['error']}")
             sources.append(rec)
         browser.close()
@@ -259,7 +371,9 @@ def main():
     (OUT / "debug_samples.json").write_text(json.dumps(SAMPLES, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"총 {len(all_items)}개 저장")
     if not all_items:
-        sys.exit(1)  # 전부 실패 시 워크플로 실패 표시
+        sys.exit(1)  # 전부 실패 시 워크플로 실패 표시 (누적 DB는 건드리지 않음)
+    new_ids = update_products(result, src_by_id, now)
+    print(f"신규 {len(new_ids)}개 (누적 DB: data/products.json)")
 
 
 if __name__ == "__main__":
