@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-17T17:42:47+09:00",
+ "run_at": "2026-12-21T10:29:16+09:00",
  "sources": [
   {
    "brand": "MLB",
@@ -13,33 +13,33 @@
    "brand": "NEW ERA",
    "category": "Men 신상품",
    "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=249",
-   "ok": true,
-   "count": 40,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=249\", waiting until \"domcontentloaded\"\n"
   },
   {
    "brand": "NEW ERA",
    "category": "Women 신상품",
    "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=250",
-   "ok": true,
-   "count": 40,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=250\", waiting until \"domcontentloaded\"\n"
   },
   {
    "brand": "NEW ERA",
    "category": "Kids 신상품",
    "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=091",
-   "ok": true,
-   "count": 40,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "Error: Page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=091\nCall log:\n  - navigating to \"https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=091\", waiting until \"domcontentloaded\"\n"
   },
   {
    "brand": "NEW ERA",
    "category": "BlackLabel 신상품",
    "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=248",
-   "ok": true,
-   "count": 14,
-   "error": ""
+   "ok": false,
+   "count": 0,
+   "error": "TimeoutError: Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=248\", waiting until \"domcontentloaded\"\n"
   },
   {
    "brand": "MLB",
@@ -180,7 +180,7 @@
    "name": "뉴 젤리 미드 비니 LA다저스",
    "price": 43000,
    "url": "https://www.mlb-korea.com/product-detail/3ABNBM266-07CGS?category=MBMB03NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNBM26607CGS/thnail/34D822DF69D34E768A02EBDFFB406D6F.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNBM26607CGS/F5798A4CB017476F8EAB829EC017CEB6.png"
   },
   {
    "id": "mlb-3awmb9066-50crp",
@@ -315,7 +315,7 @@
    "name": "미야옹 이어플랩 비니 뉴욕양키스",
    "price": 49000,
    "url": "https://www.mlb-korea.com/product-detail/3ABNV0766-50CRS?category=MBMB03NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV076650CRS/thnail/D0E27DE5033D4146A6690F9B5AD8056D.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV076650CRS/5213DF383273488BB2FD063D6DCF20CF.png"
   },
   {
    "id": "mlb-3acpb066n-43brs",
@@ -351,7 +351,7 @@
    "name": "코튼캔디 비니 LA다저스",
    "price": 46000,
    "url": "https://www.mlb-korea.com/product-detail/3ABNV0166-07VOL?category=MBMB03NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV016607VOL/thnail/379D20244254490FB951F2CD2EFBCB0E.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV016607VOL/130325D0189C4462A2F21B04D0BFFAD0.png"
   },
   {
    "id": "mlb-3abnb1666-10pkd",
@@ -378,7 +378,7 @@
    "name": "울 블렌드 케이블 비니 샌디에이고 파드리스",
    "price": 46000,
    "url": "https://www.mlb-korea.com/product-detail/3ABNB1066-13SAD?category=MBMB03NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB106613SAD/thnail/9DA88F1823F54EABB41C098E7B985B39.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB106613SAD/46C93B671B5C40AF9B417D29C12F71CC.png"
   },
   {
    "id": "mlb-3abnb0166-50crd",
@@ -579,841 +579,94 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPBB16N43NYS/thnail/ACEF673CF2E84668A710FABB73479FA9.jpg"
   },
   {
-   "id": "ne-11261279",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 299000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261279&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=a253UQ%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012333.jpg?1763713851"
-  },
-  {
-   "id": "ne-11264302",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 159000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264302&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z2d3UA%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2800000000073.jpg?1794959916"
-  },
-  {
-   "id": "ne-11264301",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 159000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264301&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bm55W14%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2800000000063.jpg?1794959887"
-  },
-  {
-   "id": "ne-11264300",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 159000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264300&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmt0W18%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2800000000053.jpg?1794959854"
-  },
-  {
-   "id": "ne-11264299",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 36000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264299&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z2Z3VQ%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007613.jpg?1794806063"
-  },
-  {
-   "id": "ne-11264297",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 36000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264297&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmp7W1k%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007593.jpg?1794806027"
-  },
-  {
-   "id": "ne-11264296",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 36000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264296&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bm90W1o%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007583.jpg?1794805991"
-  },
-  {
-   "id": "ne-11264295",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 29000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264295&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmt1W1s%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007573.jpg?1794804764"
-  },
-  {
-   "id": "ne-11264294",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 29000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264294&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmp6W1Q%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007563.jpg?1794804737"
-  },
-  {
-   "id": "ne-11264293",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 29000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264293&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmt8W1U%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007553.jpg?1794804702"
-  },
-  {
-   "id": "ne-11264289",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 89000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264289&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bGt3UFw%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030913.jpg?1794804094"
-  },
-  {
-   "id": "ne-11264288",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 89000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264288&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bml6W11F",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030903.jpg?1794804043"
-  },
-  {
-   "id": "ne-11264278",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 39000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264278&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=amh3UF4%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007443.jpg?1794543784"
-  },
-  {
-   "id": "ne-11264276",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 43000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264276&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z2V8Ug%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007423.jpg?1794543515"
-  },
-  {
-   "id": "ne-11264274",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 43000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264274&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=amd3UFg%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007403.jpg?1794543483"
-  },
-  {
-   "id": "ne-11264273",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 43000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264273&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z2p3UFk%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007393.jpg?1794543460"
-  },
-  {
-   "id": "ne-11264285",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 29000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264285&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmt5W11C",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007513.jpg?1794553486"
-  },
-  {
-   "id": "ne-11264284",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 29000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264284&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bGt3UFs%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007503.jpg?1794553512"
-  },
-  {
-   "id": "ne-11264283",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 29000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264283&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bGd3UFQ%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007493.jpg?1794553534"
-  },
-  {
-   "id": "ne-11264282",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 65000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264282&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmx3UFU%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007483.jpg?1794553181"
-  },
-  {
-   "id": "ne-11264281",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 65000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264281&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmh8W15E",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007473.jpg?1794553153"
-  },
-  {
-   "id": "ne-11264280",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 65000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264280&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=amh3U10%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007463.jpg?1794553130"
-  },
-  {
-   "id": "ne-11264265",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 79000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264265&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmh8W15G",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000183.jpg?1794447697"
-  },
-  {
-   "id": "ne-11264267",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 39000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264267&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bm56W15H",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000203.jpg?1794447749"
-  },
-  {
-   "id": "ne-11264266",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 43000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264266&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=aGd3U1g%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000193.jpg?1794447724"
-  },
-  {
-   "id": "ne-11264270",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 289000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264270&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z2h3U1k%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000233.jpg?1794447838"
-  },
-  {
-   "id": "ne-11264269",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 289000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264269&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bm13U1o%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000223.jpg?1794447810"
-  },
-  {
-   "id": "ne-11264268",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 289000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264268&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmp9W15D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000213.jpg?1794447782"
-  },
-  {
-   "id": "ne-11264229",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264229&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bWV%2FWQ%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017813.jpg?1796107087"
-  },
-  {
-   "id": "ne-11264228",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264228&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=aWZ3U1U%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017803.jpg?1796107064"
-  },
-  {
-   "id": "ne-11264227",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 49000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264227&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Zmh3Ulw%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017793.jpg?1793667007"
-  },
-  {
-   "id": "ne-11264226",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 49000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264226&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=a2t3Ul0%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017783.jpg?1793666984"
-  },
-  {
-   "id": "ne-11264225",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264225&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bm90W19G",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005623.jpg?1793600340"
-  },
-  {
-   "id": "ne-11264223",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264223&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bml5W19H",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005603.jpg?1793600294"
-  },
-  {
-   "id": "ne-11264222",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264222&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bW93Ulg%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005593.jpg?1793600256"
-  },
-  {
-   "id": "ne-11264221",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264221&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bWp3Ulk%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005583.jpg?1793600200"
-  },
-  {
-   "id": "ne-11264220",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264220&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bmt6W19C",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017773.jpg?1793598922"
-  },
-  {
-   "id": "ne-11264219",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264219&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z253Uls%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017763.jpg?1793598888"
-  },
-  {
-   "id": "ne-11264218",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264218&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=bm17W19M",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017753.jpg?1793598839"
-  },
-  {
-   "id": "ne-11264217",
-   "brand": "NEW ERA",
-   "category": "Men 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264217&xcode=249&mcode=000&scode=&type=P&sort=order&current_category=249&search=&GfDT=Z2x3UlU%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017743.jpg?1793598801"
-  },
-  {
-   "id": "ne-11264037",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 289000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264037&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Zm13UQ%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038123.jpg?1790729626"
-  },
-  {
-   "id": "ne-11264036",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 289000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264036&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bG53UA%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038113.jpg?1790729554"
-  },
-  {
-   "id": "ne-11264035",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 289000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11264035&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmp6W14%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038103.jpg?1790729459"
-  },
-  {
-   "id": "ne-11263936",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 189000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263936&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Z2x3Ug%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038083.jpg?1789538205"
-  },
-  {
-   "id": "ne-11263935",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 189000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263935&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmx8W1g%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038073.jpg?1789538150"
-  },
-  {
-   "id": "ne-11263934",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 189000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263934&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Z2l3VA%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038063.jpg?1789538090"
-  },
-  {
-   "id": "ne-11263884",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 49000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263884&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aWp3Vw%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025943.jpg?1789448740"
-  },
-  {
-   "id": "ne-11263883",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 49000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263883&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aWl3Vg%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025933.jpg?1789448641"
-  },
-  {
-   "id": "ne-11263882",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 49000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263882&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmp8W1Q%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025923.jpg?1789448517"
-  },
-  {
-   "id": "ne-11263878",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 49000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263878&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=a2V0",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025883.jpg?1789447385"
-  },
-  {
-   "id": "ne-11263877",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263877&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bW53UFw%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025873.jpg?1789438626"
-  },
-  {
-   "id": "ne-11263874",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263874&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Z2x3UF0%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025843.jpg?1789438477"
-  },
-  {
-   "id": "ne-11263873",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263873&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmt3UF4%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025833.jpg?1789438356"
-  },
-  {
-   "id": "ne-11263872",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263872&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmp%2FW11H",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025823.jpg?1789438221"
-  },
-  {
-   "id": "ne-11263870",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 46000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263870&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Zmt3UFg%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025803.jpg?1789437090"
-  },
-  {
-   "id": "ne-11263859",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263859&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Zmp3UFk%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038053.jpg?1789105310"
-  },
-  {
-   "id": "ne-11263857",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263857&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=am53UFo%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038033.jpg?1789105373"
-  },
-  {
-   "id": "ne-11263856",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263856&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmh9W11D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038023.jpg?1789105030"
-  },
-  {
-   "id": "ne-11263854",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263854&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aGV8WQ%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038003.jpg?1789104973"
-  },
-  {
-   "id": "ne-11263853",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263853&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Zmt3UFU%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037993.jpg?1789104923"
-  },
-  {
-   "id": "ne-11263852",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263852&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmx1W15E",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037983.jpg?1789102589"
-  },
-  {
-   "id": "ne-11263851",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263851&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bml4W15F",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037973.jpg?1789102540"
-  },
-  {
-   "id": "ne-11263850",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263850&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bW93U14%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037963.jpg?1789102483"
-  },
-  {
-   "id": "ne-11263849",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263849&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aGd3U18%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037953.jpg?1789102228"
-  },
-  {
-   "id": "ne-11263848",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 109000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263848&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bWh3U1g%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037943.jpg?1789102167"
-  },
-  {
-   "id": "ne-11263772",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 69000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263772&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmx%2FW15B",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037903.jpg?1788508228"
-  },
-  {
-   "id": "ne-11263771",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 69000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263771&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bml%2BW15C",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037893.jpg?1788508186"
-  },
-  {
-   "id": "ne-11263770",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
+   "id": "mlb-3atra0271-50bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "스포티브 스탠드넥 집업 뉴욕양키스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3ATRA0271-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATRA027150BKS/E7F8F5E5A73B4F6096BFCFB7AD7F7C41.png"
+  },
+  {
+   "id": "mlb-3ahda0271-50bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 스몰 레터링 세미오버핏 후드티 뉴욕양키스",
+   "price": 129000,
+   "url": "https://www.mlb-korea.com/product-detail/3AHDA0271-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AHDA027150BKS/1325CBB25A3A44A0ACE4BAF993BE8A39.png"
+  },
+  {
+   "id": "mlb-3amta0571-50bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 스몰 레터링 맨투맨 뉴욕양키스",
    "price": 99000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263770&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aGl3U1s%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037883.jpg?1788508030"
+   "url": "https://www.mlb-korea.com/product-detail/3AMTA0571-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTA057150BKS/2F6B79D5DE7C4B4E89B440527BD0B1B4.png"
   },
   {
-   "id": "ne-11263769",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 99000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263769&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aWl3U1Q%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037873.jpg?1788507972"
+   "id": "mlb-3ahds0771-07pps",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "엠트릿 등판 메가로고 후드티 LA다저스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3AHDS0771-07PPS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AHDS077107PPS/894FFFD11A084D298E312CBD2EABF921.png"
   },
   {
-   "id": "ne-11263746",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 89000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263746&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Zmh3U1U%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037843.jpg?1788501296"
+   "id": "mlb-3ftra1171-10pkm",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "여성 컴포터블 세미 크롭 후드 집업 필라델피아 필리스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FTRA1171-10PKM?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTRA117110PKM/5AB567D3B7ED4A3DADDB1AA2BAF2979D.png"
   },
   {
-   "id": "ne-11263745",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 89000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263745&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bm90W19E",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037833.jpg?1788501221"
-  },
-  {
-   "id": "ne-11263744",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 89000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263744&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bm59W19F",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037823.jpg?1788501160"
-  },
-  {
-   "id": "ne-11263743",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 89000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263743&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Z293Ul4%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037813.jpg?1788500751"
-  },
-  {
-   "id": "ne-11263742",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 99000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263742&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=Zmx3Ul8%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037803.jpg?1788500333"
-  },
-  {
-   "id": "ne-11263741",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 99000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263741&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bW93Ulg%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037793.jpg?1788500247"
-  },
-  {
-   "id": "ne-11263740",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 99000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263740&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bGd3Ulk%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037783.jpg?1788500181"
-  },
-  {
-   "id": "ne-11263736",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 99000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263736&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bmx8W19C",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037743.jpg?1788500097"
-  },
-  {
-   "id": "ne-11263734",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
+   "id": "mlb-3atrd0171-50crs",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 스몰로고 세미오버핏 후드집업 뉴욕양키스",
    "price": 119000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263734&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bGh3Uls%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037733.jpg?1788499687"
+   "url": "https://www.mlb-korea.com/product-detail/3ATRD0171-50CRS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATRD017150CRS/F0C223CDF2094A078B0613C646117D1D.png"
   },
   {
-   "id": "ne-11263730",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
-   "price": 119000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263730&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=bm95W19M",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037693.jpg?1788499637"
+   "id": "mlb-3amta0471-50bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 스몰 레터링 반집업 맨투맨 뉴욕양키스",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3AMTA0471-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTA047150BKS/B1D77EAADE2A4DB08B603F8912021E7A.png"
   },
   {
-   "id": "ne-11263729",
-   "brand": "NEW ERA",
-   "category": "Kids 신상품",
-   "name": "상품 섬네일",
+   "id": "mlb-3ahdd0171-50crs",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 스몰로고 세미오버핏 후드티 뉴욕양키스",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3AHDD0171-50CRS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AHDD017150CRS/C3F9C0B720AE4B58BA874DA0919D0B43.png"
+  },
+  {
+   "id": "mlb-3amtd0171-09mgm",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 스몰로고 세미오버핏 맨투맨 뉴욕 메츠",
    "price": 79000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263729&xcode=091&mcode=000&scode=&type=P&sort=order&current_category=091&search=&GfDT=aW13UlU%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037683.jpg?1788499330"
+   "url": "https://www.mlb-korea.com/product-detail/3AMTD0171-09MGM?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTD017109MGM/2A9FBA076CDB47F88B8C7D96196E5DF9.png"
   },
   {
-   "id": "ne-11263847",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 129000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263847&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=bmp3UA%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050036563.jpg?1789101775"
-  },
-  {
-   "id": "ne-11263846",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 129000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263846&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=amd3Uw%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050036553.jpg?1789101735"
-  },
-  {
-   "id": "ne-11261589",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 159000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261589&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=bm57W18%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011783.jpg?1768293684"
-  },
-  {
-   "id": "ne-11261588",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 159000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261588&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=bm99W1g%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011773.jpg?1768293706"
-  },
-  {
-   "id": "ne-11261366",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 129000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261366&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=bm9%2FW1k%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700060008773.jpg?1766726666"
-  },
-  {
-   "id": "ne-11261365",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 129000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261365&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=am53Vw%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700060008763.jpg?1766726694"
-  },
-  {
-   "id": "ne-11261170",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 429000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261170&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=Zm13Vg%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011703.jpg?1762154306"
-  },
-  {
-   "id": "ne-11261169",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": 429000,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261169&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=aGp3WQ%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011693.jpg?1762154199"
-  },
-  {
-   "id": "ne-11261278",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": null,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11261278&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=bm93WA%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012343.jpg?1763713655"
-  },
-  {
-   "id": "ne-11263704",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": null,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11263704&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=bml7W11E",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012033.jpg?1788334966"
-  },
-  {
-   "id": "ne-11260741",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": null,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11260741&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=Zm93UF0%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700030008633.jpg?1757913829"
-  },
-  {
-   "id": "ne-11260740",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": null,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=11260740&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=a253UF4%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700030008623.jpg?1757913601"
-  },
-  {
-   "id": "ne-3364411",
-   "brand": "NEW ERA",
-   "category": "BlackLabel 신상품",
-   "name": "상품 섬네일",
-   "price": null,
-   "url": "https://www.neweracapkorea.com/shop/shopdetail.html?branduid=3364411&xcode=248&mcode=000&scode=&type=P&sort=order&current_category=248&search=&GfDT=b2V8Ug%3D%3D",
-   "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050021483.jpg?1657000568"
+   "id": "mlb-3amts0771-50bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "모노그램 빅럭스 맨투맨 뉴욕양키스",
+   "price": 119000,
+   "url": "https://www.mlb-korea.com/product-detail/3AMTS0771-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS077150BKS/15CD354F2DF143C999E0C3FFC4B9D89B.png"
   },
   {
    "id": "mlb-3ajpa2271-50bks",
@@ -1790,7 +1043,7 @@
    "category": "NEW 신상",
    "name": "베이직 스몰 레터링로고 맨투맨 시카고 화이트삭스",
    "price": 89000,
-   "url": "https://www.mlb-korea.com/product-detail/3AMTB0264-44MGS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AMTB0264-44MGS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB026444MGS/thnail/167D6B23528A44A39927D7F64062EE2E.png"
   },
   {
@@ -1799,7 +1052,7 @@
    "category": "NEW 신상",
    "name": "바시티 다이아튜브 경량 패딩 LA다저스",
    "price": 279000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJV8166-07CRD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ADJV8166-07CRD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJV816607CRD/thnail/FBCAADFDB023424BB54E283C6A3C3C9D.png"
   },
   {
@@ -1808,17 +1061,8 @@
    "category": "NEW 신상",
    "name": "베이직 빅 그래픽 기모 맨투맨 LA다저스",
    "price": 129000,
-   "url": "https://www.mlb-korea.com/product-detail/3AMTB0566-07BKS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AMTB0566-07BKS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB056607BKS/crop/22160/38.jpg"
-  },
-  {
-   "id": "mlb-3fkcb0764-50crs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "여성 베이직 플러피 브이넥 가디건 뉴욕양키스",
-   "price": 179000,
-   "url": "https://www.mlb-korea.com/product-detail/3FKCB0764-50CRS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FKCB076450CRS/thnail/5B2AE270460D445F97D189C4731CDA8C.png"
   },
   {
    "id": "mlb-3atsb2164-50bks",
@@ -1826,7 +1070,7 @@
    "category": "NEW 신상",
    "name": "베이직 레귤러핏 기모 긴팔 하프집 티셔츠 뉴욕양키스",
    "price": 99000,
-   "url": "https://www.mlb-korea.com/product-detail/3ATSB2164-50BKS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ATSB2164-50BKS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATSB216450BKS/thnail/29FCFC9A545A40F7B6BA50F87436BDF9.png"
   },
   {
@@ -1835,7 +1079,7 @@
    "category": "NEW 신상",
    "name": "베이직 스포티브 카라 기모 맨투맨 뉴욕양키스",
    "price": 129000,
-   "url": "https://www.mlb-korea.com/product-detail/3AMTB0466-50CRS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AMTB0466-50CRS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB046650CRS/thnail/F3A7F0AE58924FEAB781E78AC819C18D.png"
   },
   {
@@ -1844,7 +1088,7 @@
    "category": "NEW 신상",
    "name": "고프코어 플리스 안감 카고 와이드 팬츠 보스턴 레드삭스",
    "price": 149000,
-   "url": "https://www.mlb-korea.com/product-detail/3AWPB0566-43BRP?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AWPB0566-43BRP?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWPB056643BRP/thnail/BE3794BD03C84650A19F194F02D7B449.png"
   },
   {
@@ -1853,7 +1097,7 @@
    "category": "NEW 신상",
    "name": "빈티지 코듀로이 카고 와이드 팬츠 뉴욕양키스",
    "price": 159000,
-   "url": "https://www.mlb-korea.com/product-detail/3AWPB0766-50CGD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AWPB0766-50CGD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWPB076650CGD/thnail/61553160155B4963AFA3C1B3A03CBFF7.png"
   },
   {
@@ -1862,7 +1106,7 @@
    "category": "NEW 신상",
    "name": "베이직 스몰로고 플리스 스티치 와이드 팬츠 뉴욕양키스",
    "price": 129000,
-   "url": "https://www.mlb-korea.com/product-detail/3APTB0866-50SAL?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3APTB0866-50SAL?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB086650SAL/thnail/53BF13ED6151410980AEC064C5368F91.png"
   },
   {
@@ -1871,7 +1115,7 @@
    "category": "NEW 신상",
    "name": "베이직 스몰로고 기모 와이드 팬츠 디트로이트 타이거즈",
    "price": 109000,
-   "url": "https://www.mlb-korea.com/product-detail/3APTB0266-46MGS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3APTB0266-46MGS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB026646MGS/thnail/CB061440B8A24C0C987FAD44653EACF7.png"
   },
   {
@@ -1963,96 +1207,6 @@
    "price": 129000,
    "url": "https://www.mlb-korea.com/product-detail/3AHDB0864-50CRS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHDB086450CRS/thnail/5D9BC22513C54A4880D36780C7ABA809.jpg"
-  },
-  {
-   "id": "mlb-3aptb0166-46mgs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "베이직 스몰로고 기모 조거 팬츠 디트로이트 타이거즈",
-   "price": 109000,
-   "url": "https://www.mlb-korea.com/product-detail/3APTB0166-46MGS?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB016646MGS/thnail/27544B7E68954EE09142964E671AC6ED.png"
-  },
-  {
-   "id": "mlb-3adjb9066-50crp",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "고어텍스 2L 경량 구스 숏패딩 뉴욕양키스",
-   "price": 519000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJB9066-50CRP?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB906650CRP/thnail/8F05C5FC31904BC29FDD93C8A0832FE0.png"
-  },
-  {
-   "id": "mlb-3advb2066-50bks",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "베이직 후드 패딩조끼 뉴욕양키스",
-   "price": 199000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADVB2066-50BKS?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADVB206650BKS/crop/7665/38.jpg"
-  },
-  {
-   "id": "mlb-3adjb2266-43brd",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "베이직 커브패딩 보스턴 레드삭스",
-   "price": 289000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJB2266-43BRD?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB226643BRD/crop/21977/38.jpg"
-  },
-  {
-   "id": "mlb-3amtb2064-50crs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "베이직 스트라이프 카라 버튼 맨투맨 뉴욕양키스",
-   "price": 139000,
-   "url": "https://www.mlb-korea.com/product-detail/3AMTB2064-50CRS?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB206450CRS/crop/7848/38.jpg"
-  },
-  {
-   "id": "mlb-3akpb0164-44mgs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "베이직 스몰 레터링 반집업 스웨터 풀오버 시카고 화이트삭스",
-   "price": 189000,
-   "url": "https://www.mlb-korea.com/product-detail/3AKPB0164-44MGS?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AKPB016444MGS/thnail/DD5BA2A9ED9F4C2A917F01F50B2DFC27.png"
-  },
-  {
-   "id": "mlb-3afdb0266-50cgm",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "폴라텍 폴라플리스 스텐넥 집업 뉴욕양키스",
-   "price": 179000,
-   "url": "https://www.mlb-korea.com/product-detail/3AFDB0266-50CGM?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AFDB026650CGM/crop/22073/38.jpg"
-  },
-  {
-   "id": "mlb-3ajpb0564-50bks",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "나일론 후드탈착 바시티자켓 뉴욕양키스",
-   "price": 279000,
-   "url": "https://www.mlb-korea.com/product-detail/3AJPB0564-50BKS?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AJPB056450BKS/crop/7759/38.jpg"
-  },
-  {
-   "id": "mlb-3ajpb0464-14brd",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "나일론 레터 바시티자켓 샌프란시스코 자이언츠",
-   "price": 299000,
-   "url": "https://www.mlb-korea.com/product-detail/3AJPB0464-14BRD?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AJPB046414BRD/thnail/B1207394C3A247288FE9FB965F7AFF71.png"
-  },
-  {
-   "id": "mlb-3ajpb0364-43gnd",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "나일론 블록킹 컬시브 바시티자켓 보스턴 레드삭스",
-   "price": 279000,
-   "url": "https://www.mlb-korea.com/product-detail/3AJPB0364-43GND?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AJPB036443GND/crop/22106/38.jpg"
   },
   {
    "id": "mlb-3acvbl16n-50sas",
@@ -2979,7 +2133,7 @@
    "name": "레오파드 반다나 뉴욕양키스",
    "price": 19000,
    "url": "https://www.mlb-korea.com/product-detail/3AETPB16N-50BGS?category=MBMB05NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETPB16N50BGS/thnail/7C241A4A285043338AB3957F358217F9.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETPB16N50BGS/CA40B1DD2A014297B5D5D3B201BCAB54.png"
   },
   {
    "id": "mlb-3aora016n-43brn",
@@ -3054,6 +2208,114 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETB036N00SIS/thnail/8AFC025B07BA4482BC3DE934EABFAA6C.png"
   },
   {
+   "id": "mlb-7ashcr17n-50bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "카고 청키 뉴욕양키스",
+   "price": 119000,
+   "url": "https://www.mlb-korea.com/product-detail/7ASHCR17N-50BKS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHCR17N50BKS/thnail/7F79DDFDE31F445DBE87C9464A36B6EB.png"
+  },
+  {
+   "id": "mlb-7ashc1b7n-50pks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "카고 청키 베이비 뉴욕양키스",
+   "price": 69000,
+   "url": "https://www.mlb-korea.com/product-detail/7ASHC1B7N-50PKS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHC1B7N50PKS/thnail/6AA55C543358483F8DA58F902B519139.png"
+  },
+  {
+   "id": "mlb-7ashjr17n-50whs",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "카고 청키 주니어 뉴욕양키스",
+   "price": 129000,
+   "url": "https://www.mlb-korea.com/product-detail/7ASHJR17N-50WHS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHJR17N50WHS/thnail/1E0E9C9D7BE445029425A7078E001504.png"
+  },
+  {
+   "id": "mlb-7acpc027n-07mtl",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "메가베어 프렌즈 웰니스 배색 볼캡 LA다저스",
+   "price": 49000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPC027N-07MTL?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC027N07MTL/thnail/462D9720B1804CDC8E6700A90C26ACF8.png"
+  },
+  {
+   "id": "mlb-7acpc057n-50nys",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "메가베어 프렌즈 웰니스 스냅백 뉴욕양키스",
+   "price": 49000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPC057N-50NYS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC057N50NYS/thnail/D07A406811AC49F9BC16F617D12408C5.png"
+  },
+  {
+   "id": "mlb-7acpb066n-13brs",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "피그먼트 워싱 볼캡 샌디에이고 파드리스",
+   "price": 39000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPB066N-13BRS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB066N13BRS/thnail/26BA2B7051994790819F93FC7B4C74F3.png"
+  },
+  {
+   "id": "mlb-7acpb066n-50cgd",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "피그먼트 워싱 볼캡 샌디에이고 파드리스",
+   "price": 39000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPB066N-50CGD",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB066N13BRS/thnail/26BA2B7051994790819F93FC7B4C74F3.png"
+  },
+  {
+   "id": "mlb-7acpc017n-50ldl",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "메가베어 프렌즈 웰니스 볼캡 뉴욕양키스",
+   "price": 43000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPC017N-50LDL?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC017N50LDL/thnail/678F7EFDAA434311A61FC88F4222E238.png"
+  },
+  {
+   "id": "mlb-7acpc037n-50sbs",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "메가베어 프렌즈 워싱 볼캡 뉴욕양키스",
+   "price": 49000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPC037N-50SBS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC037N50SBS/thnail/2B3A748F9FCD4DEF9B62F2CA2B5D9467.png"
+  },
+  {
+   "id": "mlb-7asob187n-50pkl",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "토들러 양말 3번들 뉴욕양키스",
+   "price": 15900,
+   "url": "https://www.mlb-korea.com/product-detail/7ASOB187N-50PKL?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASOB187N50PKL/thnail/60C654A402EF4F958F7BAFCAC7459E4F.png"
+  },
+  {
+   "id": "mlb-7asob117n-00bks",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "베이직 로우 3번들 MLB",
+   "price": 15900,
+   "url": "https://www.mlb-korea.com/product-detail/7ASOB117N-00BKS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASOB117N00BKS/thnail/FDC5E64324A14A7F9E4CA2BFE7A8DEBC.png"
+  },
+  {
+   "id": "mlb-7acpb067n-50nys",
+   "brand": "MLB",
+   "category": "NEW 신상",
+   "name": "시그니처 컬시브 로고 볼캡 뉴욕양키스",
+   "price": 43000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPB067N-50NYS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB067N50NYS/thnail/E44DDC7449C74C8184A1563D75FD3F72.png"
+  },
+  {
    "id": "mlb-7acpb057n-50grs",
    "brand": "MLB",
    "category": "NEW 신상",
@@ -3079,24 +2341,6 @@
    "price": 49000,
    "url": "https://www.mlb-korea.com/product-detail/7ACPB137N-43LDS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB137N43LDS/thnail/A94DC4680B6643C68B1569AEF9F16063.png"
-  },
-  {
-   "id": "mlb-7acpb066n-43lds",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "피그먼트 워싱 볼캡 보스턴 레드삭스",
-   "price": 39000,
-   "url": "https://www.mlb-korea.com/product-detail/7ACPB066N-43LDS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB066N43LDS/thnail/128026550DDC4A0EBA790673C1FC763A.png"
-  },
-  {
-   "id": "mlb-7acpb066n-50bks",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "피그먼트 워싱 볼캡 보스턴 레드삭스",
-   "price": 39000,
-   "url": "https://www.mlb-korea.com/product-detail/7ACPB066N-50BKS",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB066N43LDS/thnail/128026550DDC4A0EBA790673C1FC763A.png"
   },
   {
    "id": "mlb-7acpb147n-50hps",
@@ -3219,7 +2463,7 @@
    "id": "mlb-7fbkb0371-50yes",
    "brand": "MLB",
    "category": "NEW 신상",
-   "name": "스테이지 체리베리 책가방 세트 뉴욕양키스",
+   "name": "스테이지 체리베리 백팩 뉴욕양키스(보조가방+물병가방증정)",
    "price": 239000,
    "url": "https://www.mlb-korea.com/product-detail/7FBKB0371-50YES?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27S7FBKB037150YES/thnail/CF160B53AE584FF1A632273F1E0FFB43.png"
@@ -3246,7 +2490,7 @@
    "id": "mlb-7fbkb0571-50pks",
    "brand": "MLB",
    "category": "NEW 신상",
-   "name": "스테이지 미야옹 백팩 뉴욕양키스",
+   "name": "스테이지 미야옹 백팩 뉴욕양키스 (보조가방증정)",
    "price": 219000,
    "url": "https://www.mlb-korea.com/product-detail/7FBKB0571-50PKS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27S7FBKB057150PKS/thnail/CDF892CA9A8E497EA698144D66756294.png"
@@ -3255,7 +2499,7 @@
    "id": "mlb-7abkb0271-50brs",
    "brand": "MLB",
    "category": "NEW 신상",
-   "name": "프리미엄 투포켓 책가방 세트 뉴욕양키스",
+   "name": "프리미엄 투포켓 백팩 뉴욕양키스(보조가방증정)",
    "price": 259000,
    "url": "https://www.mlb-korea.com/product-detail/7ABKB0271-50BRS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27S7ABKB027150BRS/thnail/AA90A1D1F62B4B0B96D04138505BB338.png"
@@ -3264,7 +2508,7 @@
    "id": "mlb-7abkb0171-50sbs",
    "brand": "MLB",
    "category": "NEW 신상",
-   "name": "스테이지 글로우 백팩 뉴욕양키스",
+   "name": "스테이지 글로우 백팩 뉴욕양키스 (보조가방증정)",
    "price": 219000,
    "url": "https://www.mlb-korea.com/product-detail/7ABKB0171-50SBS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27S7ABKB017150SBS/thnail/EC230F4818DF48EF8F15830E53F89D83.png"
@@ -3273,7 +2517,7 @@
    "id": "mlb-7lbkb0671-50bks",
    "brand": "MLB",
    "category": "NEW 신상",
-   "name": "스테이지 플레이 백팩 뉴욕양키스",
+   "name": "스테이지 플레이 백팩 뉴욕양키스 (보조가방+물병가방증정)",
    "price": 239000,
    "url": "https://www.mlb-korea.com/product-detail/7LBKB0671-50BKS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27S7LBKB067150BKS/thnail/90D25ACCC82E4FB0AC127A5F69C8E55E.png"
@@ -3439,96 +2683,6 @@
    "price": 99000,
    "url": "https://www.mlb-korea.com/product-detail/7AWPB1966-07MGM?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWPB196607MGM/thnail/E96B3C003BDE444C8599C1B4DBFF47A5.png"
-  },
-  {
-   "id": "mlb-7afdb0366-07bll",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "스포티브 양면 플리스 집업 LA다저스",
-   "price": 109000,
-   "url": "https://www.mlb-korea.com/product-detail/7AFDB0366-07BLL?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AFDB036607BLL/thnail/2F8F667E37CD4CD0BA82CA05F69F51A5.png"
-  },
-  {
-   "id": "mlb-7aglb0266-07sbl",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "에어 데일리 스키장갑 LA다저스",
-   "price": 69000,
-   "url": "https://www.mlb-korea.com/product-detail/7AGLB0266-07SBL?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AGLB026607SBL/thnail/4A6DB581874E4431B50C67EA5ED78D3E.png"
-  },
-  {
-   "id": "mlb-7fwbcb166-50ivs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "바운서 패딩 부츠 걸즈 뉴욕양키스",
-   "price": 109000,
-   "url": "https://www.mlb-korea.com/product-detail/7FWBCB166-50IVS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FWBCB16650IVS/thnail/F8AE5E4FA6FA465085A11D9787E4C27B.png"
-  },
-  {
-   "id": "mlb-7fwbc1b66-43pks",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "바운서 패딩 부츠 걸즈 베이비 보스턴 레드삭스",
-   "price": 69000,
-   "url": "https://www.mlb-korea.com/product-detail/7FWBC1B66-43PKS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FWBC1B6643PKS/thnail/5AD308AB0A424CCC828DBBA031E9D087.png"
-  },
-  {
-   "id": "mlb-7amtm0466-50bks",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "스트릿 모노그램 카모 빅럭스 기모 맨투맨 뉴욕양키스",
-   "price": 79000,
-   "url": "https://www.mlb-korea.com/product-detail/7AMTM0466-50BKS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTM046650BKS/thnail/ABD22C6F288F4DDB95A5203BF251ABE5.png"
-  },
-  {
-   "id": "mlb-7amtc0366-50crs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "스트릿 드로잉 베어 기모 맨투맨 뉴욕양키스",
-   "price": 79000,
-   "url": "https://www.mlb-korea.com/product-detail/7AMTC0366-50CRS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTC036650CRS/thnail/1505243562354CA9860FC242489B296D.png"
-  },
-  {
-   "id": "mlb-7amtc0566-41brd",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "스포티브 프렌즈 캐릭터 기모 맨투맨 LA 에인절스",
-   "price": 89000,
-   "url": "https://www.mlb-korea.com/product-detail/7AMTC0566-41BRD?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTC056641BRD/thnail/C6FD444966A44FD2A765C20182DB933F.png"
-  },
-  {
-   "id": "mlb-7aptv0666-50mgs",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "스포티브 부클 스몰로고 루즈 조거 팬츠 뉴욕양키스",
-   "price": 89000,
-   "url": "https://www.mlb-korea.com/product-detail/7APTV0666-50MGS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7APTV066650MGS/thnail/7F625343B253460785BA9EE9B3710AD4.png"
-  },
-  {
-   "id": "mlb-7fwmb0766-50bks",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "여아 글로시 고소모 뉴욕양키스",
-   "price": 69000,
-   "url": "https://www.mlb-korea.com/product-detail/7FWMB0766-50BKS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FWMB076650BKS/thnail/2A674B87D7B6498CB53CCD36AFC8A6ED.png"
-  },
-  {
-   "id": "mlb-7fwmb0466-07sbl",
-   "brand": "MLB",
-   "category": "NEW 신상",
-   "name": "여아 스톤 귀달이캡 LA다저스",
-   "price": 63000,
-   "url": "https://www.mlb-korea.com/product-detail/7FWMB0466-07SBL?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FWMB046607SBL/thnail/7E1DF426F41449F5984451D6B4E8A9DE.png"
   }
  ]
 }
