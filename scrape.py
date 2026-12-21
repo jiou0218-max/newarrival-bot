@@ -55,8 +55,29 @@ RELEASE_PATTERNS = {
     # MLB(Next.js): 상세 페이지 JSON에 "releaseDate":"2026.10" (년.월, 가끔 일까지)
     "MLB": re.compile(r'releaseDate\\?"\s*:\s*\\?"(\d{4})[.\-/](\d{1,2})(?:[.\-/](\d{1,2}))?'),
     # 뉴에라(메이크샵): 상품정보 표 <div class="tb-left">출시일</div> … <div class="tb-left">2026/11/18</div>
-    "NEW ERA": re.compile(r'출시일\s*</div>.{0,400}?(\d{4})[/.\-](\d{1,2})(?:[/.\-](\d{1,2}))?', re.S),
+    #   일부 상품은 "2406/10"(연도 2자리+월/일 → 2024-06-10) 형식 → 칸 내용을 통째로 받아 parse_release로 해석
+    "NEW ERA": re.compile(r'출시일\s*</div>.{0,400}?<div class="tb-left">\s*([^<]{1,40}?)\s*</div>', re.S),
 }
+DATE_FULL = re.compile(r'(\d{4})[.\-/](\d{1,2})(?:[.\-/](\d{1,2}))?')
+DATE_YYMM = re.compile(r'(?<!\d)(\d{2})(\d{2})[.\-/](\d{1,2})(?!\d)')
+GOOD_RELEASE = re.compile(r'^20\d\d-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?$')
+
+
+def parse_release(text):
+    """'2026/11/18'·'2026.10'·'2406/10' → 'YYYY-MM[-DD]', 해석 불가면 ''"""
+    m = DATE_FULL.search(text)
+    if m and 2000 <= int(m.group(1)) <= 2099:
+        y, mo, d = int(m.group(1)), int(m.group(2)), m.group(3)
+    else:
+        m = DATE_YYMM.search(text)
+        if not m:
+            return ""
+        y, mo, d = 2000 + int(m.group(1)), int(m.group(2)), m.group(3)
+    ym = f"{y}-{mo:02d}"
+    if not GOOD_RELEASE.match(ym):
+        return ""
+    full = ym + (f"-{int(d):02d}" if d else "")
+    return full if GOOD_RELEASE.match(full) else ym
 RELEASE_MAX = 200     # 한 번에 상세 페이지 최대 조회 수 (남은 건 다음 실행에서 이어서)
 RELEASE_BUDGET = 240  # 출시일 조회에 쓰는 최대 시간(초). 넘으면 멈추고 저장 → 실행 시간 초과 방지
 
@@ -70,16 +91,17 @@ def fetch_release(item):
     m = RELEASE_PATTERNS.get(item["brand"], RELEASE_PATTERNS["MLB"]).search(html)
     if not m:
         return ""
-    y, mo, d = m.group(1), int(m.group(2)), m.group(3)
-    if not 1 <= mo <= 12:
-        return ""
-    return f"{y}-{mo:02d}" + (f"-{int(d):02d}" if d and 1 <= int(d) <= 31 else "")
+    return parse_release(m.group(0) if item["brand"] == "MLB" else m.group(1))
 
 
 def fill_release(products, today):
     """출시일이 아직 없는 상품만 상세 페이지 조회 (이미 찾은 상품은 다시 안 봄).
     못 찾은 상품은 releaseChecked 날짜를 남기고 7일 뒤 다시 시도"""
     from concurrent.futures import ThreadPoolExecutor
+    for p in products.values():  # 예전에 잘못 읽은 값(예: '2406-10')은 지우고 다시 조회
+        if p.get("release") and not GOOD_RELEASE.match(p["release"]):
+            p.pop("release", None)
+            p.pop("releaseChecked", None)
     week_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=7)).isoformat()
     todo = [p for p in products.values()
             if not p.get("release") and p.get("releaseChecked", "") <= week_ago][:RELEASE_MAX]
