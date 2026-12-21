@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:06:24+09:00",
+ "updated_at": "2026-12-21T17:16:27+09:00",
  "baselined_sources": [
   "https://www.mlb-korea.com/display/MBMB01NEW",
   "https://www.mlb-korea.com/display/MBMB02NEW",
@@ -410,6 +410,94 @@
      "ok": false,
      "count": 0,
      "error": "RuntimeError: 앞 페이지 접속 실패로 건너뜀 (URLError)"
+    },
+    {
+     "brand": "MLB",
+     "category": "여성 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB01NEW",
+     "ok": true,
+     "count": 51,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "남성 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB02NEW",
+     "ok": true,
+     "count": 51,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "신발 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB04NEW",
+     "ok": true,
+     "count": 56,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "가방 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB05NEW",
+     "ok": true,
+     "count": 55,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "키즈 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB06NEW",
+     "ok": true,
+     "count": 48,
+     "error": ""
+    }
+   ]
+  },
+  {
+   "runAt": "2026-12-21T17:16:27+09:00",
+   "week": "2026-12-21",
+   "newCount": 0,
+   "newIds": [],
+   "sources": [
+    {
+     "brand": "MLB",
+     "category": "모자 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB03NEW",
+     "ok": true,
+     "count": 54,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Men 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=249",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Women 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=250",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Kids 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=091",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "BlackLabel 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=248",
+     "ok": true,
+     "count": 14,
+     "error": ""
     },
     {
      "brand": "MLB",
@@ -3512,7 +3600,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2302-01",
+   "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
   },
   "ne-11263282": {
@@ -3527,7 +3615,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2302-01",
+   "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
   },
   "ne-11263281": {
@@ -3542,7 +3630,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2302-01",
+   "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
   },
   "ne-11263280": {
@@ -3557,7 +3645,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2302-01",
+   "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
   },
   "ne-11263279": {
@@ -3572,7 +3660,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2406-10",
+   "release": "2024-06-10",
    "releaseChecked": "2026-12-21"
   },
   "ne-11263278": {
@@ -3617,7 +3705,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2401-05",
+   "release": "2024-01-05",
    "releaseChecked": "2026-12-21"
   },
   "ne-11263274": {
@@ -3632,7 +3720,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2401-05",
+   "release": "2024-01-05",
    "releaseChecked": "2026-12-21"
   },
   "ne-11262831": {
@@ -3812,7 +3900,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2511-03",
+   "release": "2025-11-03",
    "releaseChecked": "2026-12-21"
   },
   "ne-11261169": {
@@ -3827,7 +3915,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2511-03",
+   "release": "2025-11-03",
    "releaseChecked": "2026-12-21"
   },
   "ne-11260741": {
@@ -3842,7 +3930,7 @@
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
    "baseline": true,
-   "release": "2509-11",
+   "release": "2025-09-11",
    "releaseChecked": "2026-12-21"
   },
   "ne-11260740": {
