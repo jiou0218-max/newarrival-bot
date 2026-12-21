@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T16:23:50+09:00",
+ "updated_at": "2026-12-21T16:48:12+09:00",
  "baselined_sources": [
   "https://www.mlb-korea.com/display/MBMB01NEW",
   "https://www.mlb-korea.com/display/MBMB02NEW",
@@ -188,6 +188,94 @@
      "error": "상품 0개 (차단 또는 페이지 구조 변경 가능)"
     }
    ]
+  },
+  {
+   "runAt": "2026-12-21T16:48:12+09:00",
+   "week": "2026-12-21",
+   "newCount": 0,
+   "newIds": [],
+   "sources": [
+    {
+     "brand": "MLB",
+     "category": "모자 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB03NEW",
+     "ok": true,
+     "count": 54,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Men 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=249",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Women 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=250",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Kids 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=091",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "BlackLabel 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=248",
+     "ok": true,
+     "count": 14,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "여성 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB01NEW",
+     "ok": true,
+     "count": 51,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "남성 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB02NEW",
+     "ok": true,
+     "count": 51,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "신발 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB04NEW",
+     "ok": true,
+     "count": 56,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "가방 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB05NEW",
+     "ok": true,
+     "count": 55,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "키즈 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB06NEW",
+     "ok": true,
+     "count": 48,
+     "error": ""
+    }
+   ]
   }
  ],
  "products": {
@@ -202,7 +290,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3awmb0466-50bks": {
    "id": "mlb-3awmb0466-50bks",
@@ -215,7 +305,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3ahtb0466-50bks": {
    "id": "mlb-3ahtb0466-50bks",
@@ -228,7 +320,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb406n-50cgs": {
    "id": "mlb-3acpb406n-50cgs",
@@ -241,7 +335,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-01",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3awmb0266-07blm": {
    "id": "mlb-3awmb0266-07blm",
@@ -254,7 +350,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb386n-50bks": {
    "id": "mlb-3acpb386n-50bks",
@@ -267,7 +365,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2027-02",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb096n-50rds": {
    "id": "mlb-3acpb096n-50rds",
@@ -280,7 +380,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb096n-07pks": {
    "id": "mlb-3acpb096n-07pks",
@@ -293,7 +395,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-06",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3awmb0166-50bks": {
    "id": "mlb-3awmb0166-50bks",
@@ -306,7 +410,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3awmb0366-07crs": {
    "id": "mlb-3awmb0366-07crs",
@@ -319,7 +425,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnbm266-07cgs": {
    "id": "mlb-3abnbm266-07cgs",
@@ -332,7 +440,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3awmb9066-50crp": {
    "id": "mlb-3awmb9066-50crp",
@@ -345,7 +455,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1466-07crd": {
    "id": "mlb-3abnb1466-07crd",
@@ -358,7 +470,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1566-50crs": {
    "id": "mlb-3abnb1566-50crs",
@@ -371,7 +485,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb0866-07crs": {
    "id": "mlb-3abnb0866-07crs",
@@ -384,7 +500,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb0266-07lbl": {
    "id": "mlb-3acpb0266-07lbl",
@@ -397,7 +515,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3ahtb0866-50bgl": {
    "id": "mlb-3ahtb0866-50bgl",
@@ -410,7 +530,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb0666-07bgl": {
    "id": "mlb-3acpb0666-07bgl",
@@ -423,7 +545,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb0166-43brs": {
    "id": "mlb-3acpb0166-43brs",
@@ -436,7 +560,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnv0366-43nym": {
    "id": "mlb-3abnv0366-43nym",
@@ -449,7 +575,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb166n-50cgs": {
    "id": "mlb-3acpb166n-50cgs",
@@ -462,7 +590,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb366n-07grp": {
    "id": "mlb-3acpb366n-07grp",
@@ -475,7 +605,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb0766-50bks": {
    "id": "mlb-3abnb0766-50bks",
@@ -488,7 +620,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acp6601n-50sbl": {
    "id": "mlb-3acp6601n-50sbl",
@@ -501,7 +635,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb266n-50cgs": {
    "id": "mlb-3acpb266n-50cgs",
@@ -514,7 +650,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnv0766-50crs": {
    "id": "mlb-3abnv0766-50crs",
@@ -527,7 +665,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb066n-43brs": {
    "id": "mlb-3acpb066n-43brs",
@@ -540,7 +680,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2027-01",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb0466-07crs": {
    "id": "mlb-3abnb0466-07crs",
@@ -553,7 +695,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1266-09crs": {
    "id": "mlb-3abnb1266-09crs",
@@ -566,7 +710,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnv0166-07vol": {
    "id": "mlb-3abnv0166-07vol",
@@ -579,7 +725,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1666-10pkd": {
    "id": "mlb-3abnb1666-10pkd",
@@ -592,7 +740,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1666-07bks": {
    "id": "mlb-3abnb1666-07bks",
@@ -605,7 +755,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1066-13sad": {
    "id": "mlb-3abnb1066-13sad",
@@ -618,7 +770,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb0166-50crd": {
    "id": "mlb-3abnb0166-50crd",
@@ -631,7 +785,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abn01666-07pks": {
    "id": "mlb-3abn01666-07pks",
@@ -644,7 +800,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb0366-50bks": {
    "id": "mlb-3abnb0366-50bks",
@@ -657,7 +815,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1766-50bks": {
    "id": "mlb-3abnb1766-50bks",
@@ -670,7 +830,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1866-50bks": {
    "id": "mlb-3abnb1866-50bks",
@@ -683,7 +845,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb296n-50bks": {
    "id": "mlb-3acpb296n-50bks",
@@ -696,7 +860,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-06",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb3266-50crs": {
    "id": "mlb-3acpb3266-50crs",
@@ -709,7 +875,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1166-50nyd": {
    "id": "mlb-3abnb1166-50nyd",
@@ -722,7 +890,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb1166-07lbl": {
    "id": "mlb-3abnb1166-07lbl",
@@ -735,7 +905,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3abnb0966-50ldp": {
    "id": "mlb-3abnb0966-50ldp",
@@ -748,7 +920,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb916n-50crp": {
    "id": "mlb-3acpb916n-50crp",
@@ -761,7 +935,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-06",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb2766-50col": {
    "id": "mlb-3acpb2766-50col",
@@ -774,7 +950,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-12",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb245n-07grp": {
    "id": "mlb-3acpb245n-07grp",
@@ -787,7 +965,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb245n-50cop": {
    "id": "mlb-3acpb245n-50cop",
@@ -800,7 +980,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-03",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpv216n-07rbs": {
    "id": "mlb-3acpv216n-07rbs",
@@ -813,7 +995,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpv246n-43brd": {
    "id": "mlb-3acpv246n-43brd",
@@ -826,7 +1010,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-12",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb356n-10pkd": {
    "id": "mlb-3acpb356n-10pkd",
@@ -839,7 +1025,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-05",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb346n-07bks": {
    "id": "mlb-3acpb346n-07bks",
@@ -852,7 +1040,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpbb26n-07nys": {
    "id": "mlb-3acpbb26n-07nys",
@@ -865,7 +1055,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-05",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb206n-50bks": {
    "id": "mlb-3acpb206n-50bks",
@@ -878,7 +1070,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07",
+   "releaseChecked": "2026-12-21"
   },
   "mlb-3acpb336n-50sam": {
    "id": "mlb-3acpb336n-50sam",
@@ -891,7 +1085,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264303": {
    "id": "ne-11264303",
@@ -904,7 +1100,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-18",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264302": {
    "id": "ne-11264302",
@@ -917,7 +1115,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-18",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264301": {
    "id": "ne-11264301",
@@ -930,7 +1130,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-18",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264300": {
    "id": "ne-11264300",
@@ -943,7 +1145,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-18",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264299": {
    "id": "ne-11264299",
@@ -956,7 +1160,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264297": {
    "id": "ne-11264297",
@@ -969,7 +1175,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264296": {
    "id": "ne-11264296",
@@ -982,7 +1190,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264295": {
    "id": "ne-11264295",
@@ -995,7 +1205,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264294": {
    "id": "ne-11264294",
@@ -1008,7 +1220,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264293": {
    "id": "ne-11264293",
@@ -1021,7 +1235,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264289": {
    "id": "ne-11264289",
@@ -1034,7 +1250,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264288": {
    "id": "ne-11264288",
@@ -1047,7 +1265,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264285": {
    "id": "ne-11264285",
@@ -1060,7 +1280,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264284": {
    "id": "ne-11264284",
@@ -1073,7 +1295,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264283": {
    "id": "ne-11264283",
@@ -1086,7 +1310,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264282": {
    "id": "ne-11264282",
@@ -1099,7 +1325,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-10",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264281": {
    "id": "ne-11264281",
@@ -1112,7 +1340,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-10",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264280": {
    "id": "ne-11264280",
@@ -1125,7 +1355,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-10",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264279": {
    "id": "ne-11264279",
@@ -1138,7 +1370,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264278": {
    "id": "ne-11264278",
@@ -1151,7 +1385,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264277": {
    "id": "ne-11264277",
@@ -1164,7 +1400,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264276": {
    "id": "ne-11264276",
@@ -1177,7 +1415,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264274": {
    "id": "ne-11264274",
@@ -1190,7 +1430,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264273": {
    "id": "ne-11264273",
@@ -1203,7 +1445,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-09",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264272": {
    "id": "ne-11264272",
@@ -1216,7 +1460,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264271": {
    "id": "ne-11264271",
@@ -1229,7 +1475,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264270": {
    "id": "ne-11264270",
@@ -1242,7 +1490,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264269": {
    "id": "ne-11264269",
@@ -1255,7 +1505,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264268": {
    "id": "ne-11264268",
@@ -1268,7 +1520,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264267": {
    "id": "ne-11264267",
@@ -1281,7 +1535,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264266": {
    "id": "ne-11264266",
@@ -1294,7 +1550,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264265": {
    "id": "ne-11264265",
@@ -1307,7 +1565,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-07",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264229": {
    "id": "ne-11264229",
@@ -1320,7 +1580,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264228": {
    "id": "ne-11264228",
@@ -1333,7 +1595,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264227": {
    "id": "ne-11264227",
@@ -1346,7 +1610,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-20",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264226": {
    "id": "ne-11264226",
@@ -1359,7 +1625,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-20",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264225": {
    "id": "ne-11264225",
@@ -1372,7 +1640,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264223": {
    "id": "ne-11264223",
@@ -1385,7 +1655,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264222": {
    "id": "ne-11264222",
@@ -1398,7 +1670,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264221": {
    "id": "ne-11264221",
@@ -1411,7 +1685,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264220": {
    "id": "ne-11264220",
@@ -1424,7 +1700,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-15",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264219": {
    "id": "ne-11264219",
@@ -1437,7 +1715,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-15",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264218": {
    "id": "ne-11264218",
@@ -1450,7 +1730,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-15",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264217": {
    "id": "ne-11264217",
@@ -1463,7 +1745,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-15",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264216": {
    "id": "ne-11264216",
@@ -1476,7 +1760,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-15",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264215": {
    "id": "ne-11264215",
@@ -1489,7 +1775,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-15",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264214": {
    "id": "ne-11264214",
@@ -1502,7 +1790,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-02",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264213": {
    "id": "ne-11264213",
@@ -1515,7 +1805,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-11-02",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264209": {
    "id": "ne-11264209",
@@ -1528,7 +1820,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-28",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264207": {
    "id": "ne-11264207",
@@ -1541,7 +1835,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-29",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264206": {
    "id": "ne-11264206",
@@ -1554,7 +1850,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264205": {
    "id": "ne-11264205",
@@ -1567,7 +1865,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264204": {
    "id": "ne-11264204",
@@ -1580,7 +1880,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264203": {
    "id": "ne-11264203",
@@ -1593,7 +1895,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264202": {
    "id": "ne-11264202",
@@ -1606,7 +1910,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264201": {
    "id": "ne-11264201",
@@ -1619,7 +1925,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264198": {
    "id": "ne-11264198",
@@ -1632,7 +1940,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264196": {
    "id": "ne-11264196",
@@ -1645,7 +1955,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264192": {
    "id": "ne-11264192",
@@ -1658,7 +1970,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264189": {
    "id": "ne-11264189",
@@ -1671,7 +1985,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264169": {
    "id": "ne-11264169",
@@ -1684,7 +2000,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264168": {
    "id": "ne-11264168",
@@ -1697,7 +2015,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264167": {
    "id": "ne-11264167",
@@ -1710,7 +2030,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264166": {
    "id": "ne-11264166",
@@ -1723,7 +2045,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264165": {
    "id": "ne-11264165",
@@ -1736,7 +2060,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264164": {
    "id": "ne-11264164",
@@ -1749,7 +2075,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264163": {
    "id": "ne-11264163",
@@ -1762,7 +2090,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264162": {
    "id": "ne-11264162",
@@ -1775,7 +2105,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264161": {
    "id": "ne-11264161",
@@ -1788,7 +2120,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264160": {
    "id": "ne-11264160",
@@ -1801,7 +2135,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264159": {
    "id": "ne-11264159",
@@ -1814,7 +2150,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264157": {
    "id": "ne-11264157",
@@ -1827,7 +2165,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264142": {
    "id": "ne-11264142",
@@ -1840,7 +2180,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-20",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264141": {
    "id": "ne-11264141",
@@ -1853,7 +2195,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-20",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264139": {
    "id": "ne-11264139",
@@ -1866,7 +2210,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264137": {
    "id": "ne-11264137",
@@ -1879,7 +2225,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-20",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264135": {
    "id": "ne-11264135",
@@ -1892,7 +2240,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264133": {
    "id": "ne-11264133",
@@ -1905,7 +2255,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264131": {
    "id": "ne-11264131",
@@ -1918,7 +2270,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264130": {
    "id": "ne-11264130",
@@ -1931,7 +2285,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-10-22",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264037": {
    "id": "ne-11264037",
@@ -1944,7 +2300,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264036": {
    "id": "ne-11264036",
@@ -1957,7 +2315,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-30",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11264035": {
    "id": "ne-11264035",
@@ -1970,7 +2330,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-29",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263936": {
    "id": "ne-11263936",
@@ -1983,7 +2345,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263935": {
    "id": "ne-11263935",
@@ -1996,7 +2360,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263934": {
    "id": "ne-11263934",
@@ -2009,7 +2375,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-16",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263884": {
    "id": "ne-11263884",
@@ -2022,7 +2390,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263883": {
    "id": "ne-11263883",
@@ -2035,7 +2405,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263882": {
    "id": "ne-11263882",
@@ -2048,7 +2420,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263878": {
    "id": "ne-11263878",
@@ -2061,7 +2435,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263877": {
    "id": "ne-11263877",
@@ -2074,7 +2450,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263874": {
    "id": "ne-11263874",
@@ -2087,7 +2465,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263873": {
    "id": "ne-11263873",
@@ -2100,7 +2480,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263872": {
    "id": "ne-11263872",
@@ -2113,7 +2495,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263870": {
    "id": "ne-11263870",
@@ -2126,7 +2510,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263859": {
    "id": "ne-11263859",
@@ -2139,7 +2525,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263857": {
    "id": "ne-11263857",
@@ -2152,7 +2540,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263856": {
    "id": "ne-11263856",
@@ -2165,7 +2555,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08-28",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263854": {
    "id": "ne-11263854",
@@ -2178,7 +2570,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263853": {
    "id": "ne-11263853",
@@ -2191,7 +2585,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263852": {
    "id": "ne-11263852",
@@ -2204,7 +2600,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263851": {
    "id": "ne-11263851",
@@ -2217,7 +2615,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263850": {
    "id": "ne-11263850",
@@ -2230,7 +2630,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263849": {
    "id": "ne-11263849",
@@ -2243,7 +2645,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263848": {
    "id": "ne-11263848",
@@ -2256,7 +2660,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263772": {
    "id": "ne-11263772",
@@ -2269,7 +2675,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263771": {
    "id": "ne-11263771",
@@ -2282,7 +2690,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263770": {
    "id": "ne-11263770",
@@ -2295,7 +2705,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263769": {
    "id": "ne-11263769",
@@ -2308,7 +2720,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263746": {
    "id": "ne-11263746",
@@ -2321,7 +2735,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263745": {
    "id": "ne-11263745",
@@ -2334,7 +2750,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263744": {
    "id": "ne-11263744",
@@ -2347,7 +2765,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263743": {
    "id": "ne-11263743",
@@ -2360,7 +2780,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263742": {
    "id": "ne-11263742",
@@ -2373,7 +2795,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-05",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263741": {
    "id": "ne-11263741",
@@ -2386,7 +2810,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263740": {
    "id": "ne-11263740",
@@ -2399,7 +2825,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263736": {
    "id": "ne-11263736",
@@ -2412,7 +2840,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263734": {
    "id": "ne-11263734",
@@ -2425,7 +2855,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263730": {
    "id": "ne-11263730",
@@ -2438,7 +2870,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263729": {
    "id": "ne-11263729",
@@ -2451,7 +2885,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263728": {
    "id": "ne-11263728",
@@ -2464,7 +2900,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263727": {
    "id": "ne-11263727",
@@ -2477,7 +2915,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263726": {
    "id": "ne-11263726",
@@ -2490,7 +2930,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263725": {
    "id": "ne-11263725",
@@ -2503,7 +2945,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263723": {
    "id": "ne-11263723",
@@ -2516,7 +2960,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263722": {
    "id": "ne-11263722",
@@ -2529,7 +2975,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263721": {
    "id": "ne-11263721",
@@ -2542,7 +2990,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263720": {
    "id": "ne-11263720",
@@ -2555,7 +3005,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263719": {
    "id": "ne-11263719",
@@ -2568,7 +3020,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263718": {
    "id": "ne-11263718",
@@ -2581,7 +3035,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263717": {
    "id": "ne-11263717",
@@ -2594,7 +3050,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263715": {
    "id": "ne-11263715",
@@ -2607,7 +3065,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263714": {
    "id": "ne-11263714",
@@ -2620,7 +3080,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-09-04",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263571": {
    "id": "ne-11263571",
@@ -2633,7 +3095,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263570": {
    "id": "ne-11263570",
@@ -2646,7 +3110,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08-11",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263569": {
    "id": "ne-11263569",
@@ -2659,7 +3125,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08-12",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263568": {
    "id": "ne-11263568",
@@ -2672,7 +3140,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08-12",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263567": {
    "id": "ne-11263567",
@@ -2685,7 +3155,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-08-12",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263490": {
    "id": "ne-11263490",
@@ -2698,7 +3170,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263410": {
    "id": "ne-11263410",
@@ -2711,7 +3185,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263409": {
    "id": "ne-11263409",
@@ -2724,7 +3200,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263407": {
    "id": "ne-11263407",
@@ -2737,7 +3215,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263406": {
    "id": "ne-11263406",
@@ -2750,7 +3230,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263403": {
    "id": "ne-11263403",
@@ -2763,7 +3245,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263402": {
    "id": "ne-11263402",
@@ -2776,7 +3260,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263401": {
    "id": "ne-11263401",
@@ -2789,7 +3275,9 @@
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
-   "baseline": true
+   "baseline": true,
+   "release": "2026-07-14",
+   "releaseChecked": "2026-12-21"
   },
   "ne-11263400": {
    "id": "ne-11263400",
@@ -4761,7 +5249,7 @@
    "name": "클러비 뉴욕양키스",
    "price": 149000,
    "url": "https://www.mlb-korea.com/product-detail/3ASXCB16N-50BKS?category=MBMB04NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXCB16N50BKS/thnail/54EEA1B04B5848CDA9EE0A721101DD21.png",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXCB16N50BKS/crop/8658/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
    "lastSeen": "2026-12-21",
