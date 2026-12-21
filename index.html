@@ -258,7 +258,7 @@
     fetchDb().then(function(d){
       db = d;
       items = Object.keys(d.products || {}).map(function(k){ return d.products[k]; });
-      items.forEach(function(it, i){ it._i = i; });
+      items.forEach(function(it, i){ it._i = i; if(it.release && !/^20\d\d-(0[1-9]|1[0-2])(-\d\d)?$/.test(it.release)) it.release = ''; });
       var runs = d.runs || [];
       lastRun = runs[runs.length - 1] || null;
       latestDay = lastRun ? lastRun.runAt.slice(0,10) : '';
