@@ -51,6 +51,58 @@ def http_get(url, referer, timeout=30):
         return r.read().decode("utf-8", "replace")
 
 
+RELEASE_PATTERNS = {
+    # MLB(Next.js): 상세 페이지 JSON에 "releaseDate":"2026.10" (년.월, 가끔 일까지)
+    "MLB": re.compile(r'releaseDate\\?"\s*:\s*\\?"(\d{4})[.\-/](\d{1,2})(?:[.\-/](\d{1,2}))?'),
+    # 뉴에라(메이크샵): 상품정보 표 <div class="tb-left">출시일</div> … <div class="tb-left">2026/11/18</div>
+    "NEW ERA": re.compile(r'출시일\s*</div>.{0,400}?(\d{4})[/.\-](\d{1,2})(?:[/.\-](\d{1,2}))?', re.S),
+}
+RELEASE_MAX = 900  # 한 번에 상세 페이지 최대 조회 수 (첫 실행 457개 기준)
+
+
+def fetch_release(item):
+    """상품 상세 페이지에서 출시일 추출 → 'YYYY-MM-DD' 또는 'YYYY-MM'(MLB는 보통 월까지), 없으면 ''"""
+    req = urllib.request.Request(item["url"], headers={
+        "User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Language": "ko-KR,ko;q=0.9"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        html = r.read().decode("utf-8", "replace")
+    m = RELEASE_PATTERNS.get(item["brand"], RELEASE_PATTERNS["MLB"]).search(html)
+    if not m:
+        return ""
+    y, mo, d = m.group(1), int(m.group(2)), m.group(3)
+    if not 1 <= mo <= 12:
+        return ""
+    return f"{y}-{mo:02d}" + (f"-{int(d):02d}" if d and 1 <= int(d) <= 31 else "")
+
+
+def fill_release(products, today):
+    """출시일이 아직 없는 상품만 상세 페이지 조회 (이미 찾은 상품은 다시 안 봄).
+    못 찾은 상품은 releaseChecked 날짜를 남기고 7일 뒤 다시 시도"""
+    from concurrent.futures import ThreadPoolExecutor
+    week_ago = (dt.date.fromisoformat(today) - dt.timedelta(days=7)).isoformat()
+    todo = [p for p in products.values()
+            if not p.get("release") and p.get("releaseChecked", "") <= week_ago][:RELEASE_MAX]
+    if not todo:
+        return
+    found = failed = 0
+
+    def one(p):
+        try:
+            return p, with_retry(lambda: fetch_release(p), f"출시일 {p['id']}", tries=2, waits=(5,)), None
+        except Exception as e:
+            return p, "", e
+
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for p, rel, err in ex.map(one, todo):
+            if err:
+                failed += 1  # 접속 실패는 releaseChecked 없이 두고 다음 실행에서 재시도
+                continue
+            p["release"] = rel
+            p["releaseChecked"] = today
+            found += bool(rel)
+    print(f"출시일: {len(todo)}개 조회 → {found}개 확인, {failed}개 접속 실패")
+
+
 def scrape_newera(t):
     """뉴에라(메이크샵): 목록 페이지가 내부적으로 부르는 product_list.action.html을 직접 호출.
     브라우저 불필요, sort=regdate(최신순)로 최근 등록 상품부터 받음."""
@@ -313,6 +365,11 @@ def update_products(result, src_by_id, now):
         products[it["id"]] = {**it, "week": week, "firstSeen": today, "lastSeen": today, "baseline": baseline}
         if not baseline:
             new_ids.append(it["id"])
+
+    try:
+        fill_release(products, today)
+    except Exception as e:  # 출시일은 부가 정보 → 실패해도 수집 결과는 저장
+        print(f"출시일 조회 중단: {type(e).__name__}: {e}"[:250])
 
     runs = db.get("runs", [])
     runs.append({"runAt": result["run_at"], "week": week, "newCount": len(new_ids),

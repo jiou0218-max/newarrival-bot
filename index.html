@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>신상품 관리 · MLB·뉴에라</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#fff; --line:#e4e7ec; --text:#1d2433; --sub:#667085;
+    --accent:#1f5eff; --accent-soft:#eaf0ff; --new:#e5484d; --ok:#12a150; --warn:#d97706; --star:#f5a400;
+    --mlb:#0b2a5b; --ne:#111;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic",sans-serif}
+  a{color:inherit}
+  button,select,input,textarea{font:inherit;color:inherit}
+  header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;gap:12px;padding:14px 0;flex-wrap:wrap}
+  .top h1{font-size:18px;margin:0;font-weight:700}
+  .top .meta{color:var(--sub);font-size:13px}
+  .top .sp{flex:1}
+  .btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 12px;cursor:pointer;white-space:nowrap}
+  .btn:hover{background:#f2f4f7}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{filter:brightness(.95)}
+  .badge{display:inline-flex;align-items:center;gap:6px;font-size:12px;padding:3px 9px;border-radius:999px;background:#f2f4f7;color:var(--sub)}
+  .badge .dot{width:7px;height:7px;border-radius:50%;background:currentColor}
+  .badge.run{background:#fff4e5;color:var(--warn)}
+  .badge.ok{background:#e8f7ee;color:var(--ok)}
+  .badge.fail{background:#fdecec;color:var(--new)}
+  nav.tabs{display:flex;gap:4px}
+  nav.tabs button{border:0;background:none;padding:10px 14px;cursor:pointer;color:var(--sub);border-bottom:2px solid transparent;font-weight:600}
+  nav.tabs button.on{color:var(--text);border-color:var(--text)}
+  main{padding:20px 0 60px}
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer}
+  .stat:hover{border-color:#c9cfd8}
+  .stat .l{color:var(--sub);font-size:12px}
+  .stat .v{font-size:24px;font-weight:700;margin-top:2px;font-variant-numeric:tabular-nums}
+  .stat .v small{font-size:13px;color:var(--sub);font-weight:500;margin-left:4px}
+  .filters{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+  .filters select,.filters input[type=search]{border:1px solid var(--line);border-radius:8px;padding:7px 10px;background:#fff}
+  .filters input[type=search]{flex:1;min-width:200px}
+  .filters label.chk{display:flex;align-items:center;gap:6px;color:var(--sub);font-size:13px;cursor:pointer}
+  .bar{display:flex;align-items:center;gap:8px;margin:4px 2px 12px;color:var(--sub);font-size:13px;flex-wrap:wrap}
+  .bar .sp{flex:1}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+  .card.checked{opacity:.62}
+  .card.archived{opacity:.5}
+  .thumb{position:relative;aspect-ratio:1/1;background:#f2f4f7;display:block}
+  .thumb img{position:relative;width:100%;height:100%;object-fit:contain;display:block;background:#f2f4f7}
+  .thumb .noimg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#98a2b3;font-size:12px}
+  .tags{position:absolute;left:8px;top:8px;display:flex;gap:4px;flex-wrap:wrap}
+  .tag{font-size:11px;font-weight:700;padding:2px 7px;border-radius:6px;background:rgba(255,255,255,.92);border:1px solid var(--line)}
+  .tag.new{background:var(--new);color:#fff;border-color:var(--new)}
+  .tag.gone{background:#475467;color:#fff;border-color:#475467}
+  .body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+  .brandline{display:flex;gap:6px;align-items:center;font-size:12px;color:var(--sub)}
+  .brand{font-weight:700;color:#fff;border-radius:4px;padding:0 6px;font-size:11px}
+  .brand.MLB{background:var(--mlb)}
+  .brand.NE{background:var(--ne)}
+  .name{font-weight:600;text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+  .name:hover{text-decoration:underline}
+  .price{font-weight:700;font-variant-numeric:tabular-nums}
+  .seen{font-size:12px;color:var(--sub)}
+  .rel{font-size:12px;color:var(--text)}
+  .rel span{color:#98a2b3}
+  .acts{display:flex;gap:6px;margin-top:auto;padding-top:8px}
+  .acts button{flex:1;border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 0;cursor:pointer;font-size:12px;color:var(--sub)}
+  .acts button:hover{background:#f2f4f7}
+  .acts button.on.c{background:#e8f7ee;border-color:#b7e4c7;color:var(--ok);font-weight:700}
+  .acts button.on.s{background:#fff7e0;border-color:#f6d77a;color:#b47b00;font-weight:700}
+  .acts button.on.a{background:#eef0f3;border-color:#cfd4dc;color:#344054;font-weight:700}
+  .acts button.on.m{background:var(--accent-soft);border-color:#c3d3ff;color:var(--accent);font-weight:700}
+  .memo{display:none;margin-top:6px}
+  .memo.open{display:block}
+  .memo textarea{width:100%;min-height:60px;border:1px solid var(--line);border-radius:7px;padding:6px 8px;resize:vertical;font-size:13px}
+  .memo-preview{font-size:12px;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:4px 7px;white-space:pre-wrap;word-break:break-all}
+  .more{display:flex;justify-content:center;margin-top:18px}
+  .empty{text-align:center;color:var(--sub);padding:60px 0}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 0;overflow:auto}
+  table{width:100%;border-collapse:collapse}
+  th,td{text-align:left;padding:10px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;color:var(--sub);font-weight:600;background:#fafbfc}
+  tr:last-child td{border-bottom:0}
+  td.num{font-variant-numeric:tabular-nums;text-align:right}
+  th.num{text-align:right}
+  tr.click{cursor:pointer}
+  tr.click:hover td{background:#f8f9fb}
+  .fail-list{color:var(--new);font-size:12px}
+  .weeks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+  .week{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;cursor:pointer}
+  .week:hover{border-color:#c9cfd8}
+  .week h3{margin:0 0 2px;font-size:15px}
+  .week .r{color:var(--sub);font-size:12px;margin-bottom:10px}
+  .week .nums{display:flex;gap:14px}
+  .week .nums div{font-size:12px;color:var(--sub)}
+  .week .nums b{display:block;font-size:20px;color:var(--text);font-variant-numeric:tabular-nums}
+  .week .thumbs{display:flex;gap:6px;margin-top:10px}
+  .week .thumbs img{width:44px;height:44px;object-fit:contain;background:#f2f4f7;border-radius:6px}
+  .sec-title{font-size:15px;font-weight:700;margin:22px 2px 10px}
+  .sec-title:first-child{margin-top:0}
+  .note{color:var(--sub);font-size:13px;margin:0 2px 12px}
+  footer{color:var(--sub);font-size:12px;padding:24px 0;border-top:1px solid var(--line);margin-top:30px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  footer .sp{flex:1}
+  .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2433;color:#fff;padding:9px 16px;border-radius:8px;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+  .toast.show{opacity:1}
+  .hide{display:none!important}
+  @media (max-width:860px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <h1>신상품 관리</h1>
+      <span class="meta" id="updated">불러오는 중…</span>
+      <span class="badge" id="runBadge"><span class="dot"></span><span>수집 상태 확인 중</span></span>
+      <span class="sp"></span>
+      <button class="btn" id="reloadBtn" title="최신 데이터 다시 불러오기">↻ 새로고침</button>
+      <a class="btn primary" id="runBtn" target="_blank" rel="noopener"
+         href="https://github.com/jiou0218-max/newarrival-bot/actions/workflows/scrape.yml">▶ 지금 수집</a>
+    </div>
+    <nav class="tabs">
+      <button data-tab="items" class="on">상품</button>
+      <button data-tab="weeks">주차별 아카이브</button>
+      <button data-tab="runs">수집 기록</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- 상품 -->
+  <section id="tab-items">
+    <div class="stats" id="stats"></div>
+    <div class="filters">
+      <select id="fWeek" title="주차"></select>
+      <select id="fBrand" title="브랜드">
+        <option value="">전체 브랜드</option>
+        <option value="MLB">MLB</option>
+        <option value="NEW ERA">뉴에라</option>
+      </select>
+      <select id="fCat" title="카테고리"></select>
+      <select id="fRel" title="출시 시기"></select>
+      <select id="fStatus" title="상태">
+        <option value="">전체 상태</option>
+        <option value="new">신규만</option>
+        <option value="unchecked">미확인</option>
+        <option value="checked">확인함</option>
+        <option value="star">관심 ★</option>
+        <option value="memo">메모 있음</option>
+        <option value="gone">신상 목록에서 내려감</option>
+        <option value="archived">보관함</option>
+      </select>
+      <input type="search" id="fQ" placeholder="상품명 · 상품코드 · 메모 검색">
+      <select id="fSort" title="정렬">
+        <option value="recent">최근 발견순</option>
+        <option value="release">출시일 최신순</option>
+        <option value="priceAsc">가격 낮은순</option>
+        <option value="priceDesc">가격 높은순</option>
+        <option value="name">이름순</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="fBase" checked> 첫 수집분 포함</label>
+    </div>
+    <div class="bar">
+      <span id="count"></span>
+      <span class="sp"></span>
+      <button class="btn" id="checkAllBtn">보이는 상품 모두 확인</button>
+      <button class="btn" id="csvBtn">CSV 내려받기</button>
+      <button class="btn" id="resetBtn">필터 초기화</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn hide" id="moreBtn">더 보기</button></div>
+    <div class="empty hide" id="empty">조건에 맞는 상품이 없어요.</div>
+  </section>
+
+  <!-- 주차별 아카이브 -->
+  <section id="tab-weeks" class="hide">
+    <p class="note">주차마다 처음 발견된 상품을 모아 보관해요. 카드를 누르면 그 주 상품만 볼 수 있어요. “첫 수집분”은 수집을 처음 시작할 때 이미 있던 상품이라 신규로 세지 않아요.</p>
+    <div class="weeks" id="weeks"></div>
+  </section>
+
+  <!-- 수집 기록 -->
+  <section id="tab-runs" class="hide">
+    <div class="sec-title">최근 수집 결과 (페이지별)</div>
+    <div class="panel"><table id="srcTable"></table></div>
+    <div class="sec-title">전체 수집 기록</div>
+    <div class="panel"><table id="runTable"></table></div>
+  </section>
+
+  <footer>
+    <span>확인 · 관심 · 보관 · 메모는 <b>이 브라우저에만</b> 저장돼요. 다른 PC에서 이어 쓰려면 백업 파일을 옮기세요.</span>
+    <span class="sp"></span>
+    <button class="btn" id="exportBtn">백업 내보내기</button>
+    <button class="btn" id="importBtn">백업 가져오기</button>
+    <input type="file" id="importFile" accept="application/json" class="hide">
+  </footer>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  var REPO = 'jiou0218-max/newarrival-bot';
+  var SOURCES = ['./data/products.json', 'https://raw.githubusercontent.com/' + REPO + '/main/data/products.json'];
+  var KEY = 'nab.state.v1';
+  var PAGE = 60;
+
+  var db = null, items = [], lastRun = null, latestDay = '';
+  var state = load();
+  var shown = PAGE, filtered = [];
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function won(p){ return p == null ? '가격 정보 없음' : p.toLocaleString('ko-KR') + '원'; }
+  function relText(r){ return r ? r.replace(/-/g, '.') : ''; }
+  function brandLabel(b){ return b === 'NEW ERA' ? '뉴에라' : b; }
+  function md(d){ if(!d) return ''; var p = d.slice(0,10).split('-'); return (+p[1]) + '/' + (+p[2]); }
+  function weekRange(w){
+    var d = new Date(w + 'T00:00:00'); var e = new Date(d); e.setDate(d.getDate() + 6);
+    return (d.getMonth()+1) + '/' + d.getDate() + ' ~ ' + (e.getMonth()+1) + '/' + e.getDate();
+  }
+  function fmtTime(iso){
+    if(!iso) return '';
+    var d = new Date(iso);
+    return d.toLocaleString('ko-KR', {timeZone:'Asia/Seoul', month:'numeric', day:'numeric', weekday:'short', hour:'2-digit', minute:'2-digit'});
+  }
+  function toast(msg){ var t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toast._t); toast._t = setTimeout(function(){ t.classList.remove('show'); }, 1800); }
+
+  function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
+  function save(){ localStorage.setItem(KEY, JSON.stringify(state)); }
+  function st(id){ return state[id] || {}; }
+  function setSt(id, k, v){
+    var s = state[id] || {};
+    if(v) s[k] = v; else delete s[k];
+    if(Object.keys(s).length) state[id] = s; else delete state[id];
+    save();
+  }
+
+  // ---------- 데이터 불러오기 ----------
+  function fetchDb(i){
+    i = i || 0;
+    if(i >= SOURCES.length) return Promise.reject(new Error('데이터를 불러오지 못했어요'));
+    return fetch(SOURCES[i] + '?t=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function(){ return fetchDb(i + 1); });
+  }
+
+  function init(){
+    $('updated').textContent = '불러오는 중…';
+    fetchDb().then(function(d){
+      db = d;
+      items = Object.keys(d.products || {}).map(function(k){ return d.products[k]; });
+      items.forEach(function(it, i){ it._i = i; });
+      var runs = d.runs || [];
+      lastRun = runs[runs.length - 1] || null;
+      latestDay = lastRun ? lastRun.runAt.slice(0,10) : '';
+      $('updated').textContent = '마지막 수집 ' + fmtTime(d.updated_at);
+      buildWeekOptions(); buildCatOptions(); buildRelOptions(); readHash();
+      renderStats(); render(); renderWeeks(); renderRuns();
+    }).catch(function(e){
+      $('updated').textContent = e.message;
+      $('grid').innerHTML = '';
+      $('empty').textContent = '데이터를 불러오지 못했어요. 잠시 후 새로고침해 주세요.';
+      $('empty').classList.remove('hide');
+    });
+    checkRunStatus();
+  }
+
+  // ---------- 상품 목록 ----------
+  function weeks(){
+    var set = {};
+    items.forEach(function(it){ set[it.week] = 1; });
+    (db.runs || []).forEach(function(r){ set[r.week] = 1; });
+    return Object.keys(set).sort().reverse();
+  }
+  function isGone(it){ return latestDay && it.lastSeen && it.lastSeen < latestDay; }
+
+  function buildWeekOptions(){
+    var cur = $('fWeek').value;
+    $('fWeek').innerHTML = '<option value="">전체 주차</option>' + weeks().map(function(w, i){
+      return '<option value="' + w + '">' + weekRange(w) + (i === 0 ? ' (이번 주)' : '') + '</option>';
+    }).join('');
+    $('fWeek').value = cur;
+  }
+  function buildRelOptions(){
+    var cur = $('fRel').value, months = {}, none = 0;
+    items.forEach(function(it){ if(it.release) months[it.release.slice(0,7)] = (months[it.release.slice(0,7)] || 0) + 1; else none++; });
+    var keys = Object.keys(months).sort().reverse();
+    $('fRel').innerHTML = '<option value="">전체 출시 시기</option>' +
+      '<option value="30d">최근 30일 출시</option><option value="90d">최근 90일 출시</option>' +
+      keys.map(function(k){ var p = k.split('-'); return '<option value="' + k + '">' + p[0] + '년 ' + (+p[1]) + '월 출시 (' + months[k] + ')</option>'; }).join('') +
+      (none ? '<option value="none">출시일 미확인 (' + none + ')</option>' : '');
+    $('fRel').value = cur;
+    if($('fRel').value !== cur) $('fRel').value = '';
+  }
+  function relDays(r){
+    // 출시일까지 지난 날짜 수. 월만 있으면 그 달 1일 기준
+    var d = new Date((r.length === 7 ? r + '-01' : r) + 'T00:00:00');
+    return (Date.now() - d.getTime()) / 864e5;
+  }
+  function buildCatOptions(){
+    var b = $('fBrand').value, cur = $('fCat').value, cats = {};
+    items.forEach(function(it){ if(!b || it.brand === b) cats[it.brand + '|' + it.category] = it; });
+    var keys = Object.keys(cats).sort();
+    $('fCat').innerHTML = '<option value="">전체 카테고리</option>' + keys.map(function(k){
+      var p = k.split('|');
+      return '<option value="' + esc(p[1]) + '">' + (b ? '' : brandLabel(p[0]) + ' · ') + esc(p[1]) + '</option>';
+    }).join('');
+    $('fCat').value = keys.some(function(k){ return k.split('|')[1] === cur; }) ? cur : '';
+  }
+
+  function getFilters(){
+    return { week:$('fWeek').value, brand:$('fBrand').value, cat:$('fCat').value, status:$('fStatus').value, rel:$('fRel').value,
+             q:$('fQ').value.trim().toLowerCase(), sort:$('fSort').value, base:$('fBase').checked };
+  }
+
+  function applyFilters(){
+    var f = getFilters();
+    var list = items.filter(function(it){
+      var s = st(it.id);
+      if(f.week && it.week !== f.week) return false;
+      if(f.brand && it.brand !== f.brand) return false;
+      if(f.cat && it.category !== f.cat) return false;
+      if(f.rel === 'none'){ if(it.release) return false; }
+      else if(f.rel === '30d' || f.rel === '90d'){
+        if(!it.release) return false;
+        var lim = f.rel === '30d' ? 30 : 90, days = relDays(it.release);
+        // 월 단위(MLB)는 그 달이 기간에 걸치면 포함
+        if(it.release.length === 7 ? days > lim + 31 : days > lim) return false;
+      }
+      else if(f.rel && (it.release || '').slice(0,7) !== f.rel) return false;
+      if(!f.base && it.baseline) return false;
+      if(f.status === 'archived'){ if(!s.a) return false; }
+      else if(s.a) return false;
+      if(f.status === 'new' && it.baseline) return false;
+      if(f.status === 'unchecked' && s.c) return false;
+      if(f.status === 'checked' && !s.c) return false;
+      if(f.status === 'star' && !s.s) return false;
+      if(f.status === 'memo' && !s.m) return false;
+      if(f.status === 'gone' && !isGone(it)) return false;
+      if(f.q){
+        var hay = (it.name + ' ' + it.id + ' ' + it.category + ' ' + (s.m || '')).toLowerCase();
+        if(f.q.split(/\s+/).some(function(w){ return hay.indexOf(w) < 0; })) return false;
+      }
+      return true;
+    });
+    var cmp = {
+      recent: function(a, b){ return (b.firstSeen || '').localeCompare(a.firstSeen || '') || (a.baseline - b.baseline) || a._i - b._i; },
+      release: function(a, b){ return (b.release || '').localeCompare(a.release || '') || a._i - b._i; },
+      priceAsc: function(a, b){ return (a.price == null ? 1e12 : a.price) - (b.price == null ? 1e12 : b.price); },
+      priceDesc: function(a, b){ return (b.price || 0) - (a.price || 0); },
+      name: function(a, b){ return a.name.localeCompare(b.name, 'ko'); }
+    }[f.sort];
+    list.sort(cmp);
+    return list;
+  }
+
+  function cardHtml(it){
+    var s = st(it.id), ne = it.brand === 'NEW ERA';
+    var tags = (it.baseline ? '' : '<span class="tag new">NEW</span>') + (isGone(it) ? '<span class="tag gone">목록에서 내려감</span>' : '');
+    var img = it.img
+      ? '<span class="noimg">이미지 없음</span><img loading="lazy" referrerpolicy="no-referrer" src="' + esc(it.img) + '" alt="' + esc(it.name) + '" onerror="this.remove()">'
+      : '<span class="noimg">이미지 없음</span>';
+    return '<div class="card' + (s.c ? ' checked' : '') + (s.a ? ' archived' : '') + '" data-id="' + esc(it.id) + '">' +
+      '<a class="thumb" href="' + esc(it.url) + '" target="_blank" rel="noopener">' + img + '<span class="tags">' + tags + '</span></a>' +
+      '<div class="body">' +
+        '<div class="brandline"><span class="brand ' + (ne ? 'NE' : 'MLB') + '">' + (ne ? 'NEW ERA' : 'MLB') + '</span>' + esc(it.category) + '</div>' +
+        '<a class="name" href="' + esc(it.url) + '" target="_blank" rel="noopener" title="' + esc(it.name) + '">' + esc(it.name) + '</a>' +
+        '<div class="price">' + won(it.price) + '</div>' +
+        '<div class="rel">' + (it.release ? '출시 <b>' + relText(it.release) + '</b>' : '<span>출시일 미확인</span>') + '</div>' +
+        '<div class="seen">' + (it.baseline ? '첫 수집 ' : '발견 ') + md(it.firstSeen) + (isGone(it) ? ' · 마지막 확인 ' + md(it.lastSeen) : '') + '</div>' +
+        (s.m ? '<div class="memo-preview">' + esc(s.m) + '</div>' : '') +
+        '<div class="memo"><textarea placeholder="메모 (자동 저장)">' + esc(s.m || '') + '</textarea></div>' +
+        '<div class="acts">' +
+          '<button class="c' + (s.c ? ' on' : '') + '" data-act="c" title="확인">✓ 확인</button>' +
+          '<button class="s' + (s.s ? ' on' : '') + '" data-act="s" title="관심">★ 관심</button>' +
+          '<button class="m' + (s.m ? ' on' : '') + '" data-act="m" title="메모">메모</button>' +
+          '<button class="a' + (s.a ? ' on' : '') + '" data-act="a" title="보관함으로 이동/꺼내기">' + (s.a ? '꺼내기' : '보관') + '</button>' +
+        '</div>' +
+      '</div></div>';
+  }
+
+  function render(keep){
+    if(!db) return;
+    filtered = applyFilters();
+    if(!keep) shown = PAGE;
+    var part = filtered.slice(0, shown);
+    $('grid').innerHTML = part.map(cardHtml).join('');
+    $('count').textContent = '상품 ' + filtered.length.toLocaleString() + '개' + (filtered.length > part.length ? ' 중 ' + part.length + '개 표시' : '');
+    $('moreBtn').classList.toggle('hide', filtered.length <= shown);
+    $('empty').classList.toggle('hide', filtered.length > 0);
+    $('empty').textContent = '조건에 맞는 상품이 없어요.';
+    writeHash();
+  }
+
+  function renderStats(){
+    var w = lastRun ? lastRun.week : '';
+    var thisWeek = items.filter(function(it){ return it.week === w && !it.baseline; });
+    var mlb = thisWeek.filter(function(it){ return it.brand === 'MLB'; }).length;
+    var unchecked = items.filter(function(it){ return !it.baseline && !st(it.id).c && !st(it.id).a; }).length;
+    var starred = items.filter(function(it){ return st(it.id).s; }).length;
+    var stats = [
+      {l:'이번 주 신규', v:thisWeek.length, go:{week:w, status:'new'}},
+      {l:'MLB 신규 (이번 주)', v:mlb, go:{week:w, status:'new', brand:'MLB'}},
+      {l:'뉴에라 신규 (이번 주)', v:thisWeek.length - mlb, go:{week:w, status:'new', brand:'NEW ERA'}},
+      {l:'미확인 신규 (전체)', v:unchecked, go:{status:'unchecked', base:false}},
+      {l:'누적 상품', v:items.length, sub:'관심 ' + starred, go:{}}
+    ];
+    $('stats').innerHTML = stats.map(function(s, i){
+      return '<div class="stat" data-i="' + i + '"><div class="l">' + s.l + '</div><div class="v">' + s.v.toLocaleString() + (s.sub ? '<small>' + s.sub + '</small>' : '') + '</div></div>';
+    }).join('');
+    Array.prototype.forEach.call($('stats').children, function(el){
+      el.onclick = function(){ setFilters(stats[+el.dataset.i].go); };
+    });
+  }
+
+  function setFilters(g){
+    $('fWeek').value = g.week || '';
+    $('fBrand').value = g.brand || '';
+    buildCatOptions();
+    $('fCat').value = g.cat || '';
+    $('fRel').value = g.rel || '';
+    $('fStatus').value = g.status || '';
+    $('fQ').value = g.q || '';
+    $('fBase').checked = g.base !== false;
+    showTab('items');
+    render();
+  }
+
+  // ---------- 주차별 아카이브 ----------
+  function renderWeeks(){
+    var html = weeks().map(function(w, i){
+      var list = items.filter(function(it){ return it.week === w; });
+      var news = list.filter(function(it){ return !it.baseline; });
+      var mlb = news.filter(function(it){ return it.brand === 'MLB'; }).length;
+      var pics = (news.length ? news : list).filter(function(it){ return it.img; }).slice(0, 5);
+      return '<div class="week" data-w="' + w + '"><h3>' + weekRange(w) + (i === 0 ? ' · 이번 주' : '') + '</h3>' +
+        '<div class="r">' + w.slice(0,4) + '년 · 월요일 ' + md(w) + ' 시작</div>' +
+        '<div class="nums"><div><b>' + news.length + '</b>신규</div><div><b>' + mlb + '</b>MLB</div><div><b>' + (news.length - mlb) + '</b>뉴에라</div>' +
+        (list.length - news.length ? '<div><b>' + (list.length - news.length) + '</b>첫 수집분</div>' : '') + '</div>' +
+        '<div class="thumbs">' + pics.map(function(it){ return '<img loading="lazy" referrerpolicy="no-referrer" src="' + esc(it.img) + '" alt="" onerror="this.remove()">'; }).join('') + '</div></div>';
+    }).join('');
+    $('weeks').innerHTML = html || '<div class="empty">아직 기록이 없어요.</div>';
+    Array.prototype.forEach.call(document.querySelectorAll('.week'), function(el){
+      el.onclick = function(){ setFilters({week: el.dataset.w}); };
+    });
+  }
+
+  // ---------- 수집 기록 ----------
+  function renderRuns(){
+    var runs = (db.runs || []).slice().reverse();
+    var srcs = lastRun ? lastRun.sources : [];
+    $('srcTable').innerHTML = '<tr><th>브랜드</th><th>페이지</th><th>결과</th><th class="num">수집 수</th><th>주소</th></tr>' +
+      srcs.map(function(s){
+        return '<tr><td>' + brandLabel(s.brand) + '</td><td>' + esc(s.category) + '</td><td>' +
+          (s.ok ? '<span class="badge ok"><span class="dot"></span>성공</span>' : '<span class="badge fail"><span class="dot"></span>실패</span><div class="fail-list">' + esc(s.error) + '</div>') +
+          '</td><td class="num">' + s.count + '</td><td><a href="' + esc(s.url) + '" target="_blank" rel="noopener">열기 ↗</a></td></tr>';
+      }).join('');
+    $('runTable').innerHTML = '<tr><th>실행 시각</th><th>주차</th><th class="num">신규</th><th>페이지</th><th>실패한 페이지</th></tr>' +
+      runs.map(function(r){
+        var ok = r.sources.filter(function(s){ return s.ok; }).length;
+        var fails = r.sources.filter(function(s){ return !s.ok; }).map(function(s){ return brandLabel(s.brand) + ' ' + s.category; });
+        return '<tr class="click" data-w="' + r.week + '"><td>' + fmtTime(r.runAt) + '</td><td>' + weekRange(r.week) + '</td><td class="num">' + r.newCount +
+          '</td><td>' + ok + '/' + r.sources.length + ' 성공</td><td class="fail-list">' + (esc(fails.join(', ')) || '<span style="color:var(--sub)">없음</span>') + '</td></tr>';
+      }).join('');
+    Array.prototype.forEach.call(document.querySelectorAll('#runTable tr.click'), function(el){
+      el.onclick = function(){ setFilters({week: el.dataset.w, status:'new'}); };
+    });
+  }
+
+  // ---------- GitHub 실행 상태 ----------
+  var pollT;
+  function checkRunStatus(){
+    clearTimeout(pollT);
+    fetch('https://api.github.com/repos/' + REPO + '/actions/runs?per_page=1', {cache:'no-store'})
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(d){
+        var r = d && d.workflow_runs && d.workflow_runs[0], b = $('runBadge'), t = b.lastChild;
+        if(!r){ b.className = 'badge'; t.textContent = '수집 상태 알 수 없음'; return; }
+        if(r.status !== 'completed'){
+          b.className = 'badge run'; t.textContent = '지금 수집 중… (' + fmtTime(r.run_started_at || r.created_at) + ' 시작)';
+          b.dataset.running = '1';
+          pollT = setTimeout(checkRunStatus, 30000);
+        } else {
+          var was = b.dataset.running; delete b.dataset.running;
+          b.className = 'badge ' + (r.conclusion === 'success' ? 'ok' : 'fail');
+          t.textContent = (r.conclusion === 'success' ? '최근 수집 성공' : '최근 수집 실패') + ' · ' + fmtTime(r.updated_at);
+          if(was){ toast('수집이 끝났어요. 1~2분 뒤 새로고침하면 반영돼요.'); setTimeout(init, 90000); }
+        }
+      }).catch(function(){});
+  }
+
+  // ---------- 탭 · 주소 ----------
+  function showTab(name){
+    Array.prototype.forEach.call(document.querySelectorAll('nav.tabs button'), function(b){ b.classList.toggle('on', b.dataset.tab === name); });
+    ['items','weeks','runs'].forEach(function(t){ $('tab-' + t).classList.toggle('hide', t !== name); });
+  }
+  function writeHash(){
+    var f = getFilters(), p = [];
+    ['week','brand','cat','rel','status','q'].forEach(function(k){ if(f[k]) p.push(k + '=' + encodeURIComponent(f[k])); });
+    if(f.sort !== 'recent') p.push('sort=' + f.sort);
+    if(!f.base) p.push('base=0');
+    history.replaceState(null, '', p.length ? '#' + p.join('&') : location.pathname + location.search);
+  }
+  function readHash(){
+    var h = {}; location.hash.slice(1).split('&').forEach(function(kv){ if(!kv) return; var p = kv.split('='); h[p[0]] = decodeURIComponent(p[1] || ''); });
+    if(h.week) $('fWeek').value = h.week;
+    if(h.brand){ $('fBrand').value = h.brand; buildCatOptions(); }
+    if(h.cat) $('fCat').value = h.cat;
+    if(h.rel) $('fRel').value = h.rel;
+    if(h.status) $('fStatus').value = h.status;
+    if(h.q) $('fQ').value = h.q;
+    if(h.sort) $('fSort').value = h.sort;
+    if(h.base === '0') $('fBase').checked = false;
+  }
+
+  // ---------- 이벤트 ----------
+  Array.prototype.forEach.call(document.querySelectorAll('nav.tabs button'), function(b){ b.onclick = function(){ showTab(b.dataset.tab); }; });
+  ['fWeek','fCat','fRel','fStatus','fSort','fBase'].forEach(function(id){ $(id).onchange = function(){ render(); }; });
+  $('fBrand').onchange = function(){ buildCatOptions(); render(); };
+  var qT; $('fQ').oninput = function(){ clearTimeout(qT); qT = setTimeout(function(){ render(); }, 200); };
+  $('moreBtn').onclick = function(){ shown += PAGE; render(true); };
+  $('resetBtn').onclick = function(){ setFilters({}); $('fSort').value = 'recent'; render(); };
+  $('reloadBtn').onclick = function(){ init(); toast('새로 불러왔어요'); };
+
+  $('grid').addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-act]'); if(!btn) return;
+    var card = btn.closest('.card'), id = card.dataset.id, act = btn.dataset.act, s = st(id);
+    if(act === 'm'){ var m = card.querySelector('.memo'); m.classList.toggle('open'); if(m.classList.contains('open')) m.querySelector('textarea').focus(); return; }
+    setSt(id, act, s[act] ? 0 : 1);
+    if(act === 'a') toast(s.a ? '보관함에서 꺼냈어요' : '보관함으로 옮겼어요');
+    renderStats(); render(true);
+  });
+  $('grid').addEventListener('input', function(e){
+    if(e.target.tagName !== 'TEXTAREA') return;
+    var id = e.target.closest('.card').dataset.id;
+    setSt(id, 'm', e.target.value.trim() ? e.target.value : 0);
+  });
+  $('grid').addEventListener('focusout', function(e){
+    if(e.target.tagName === 'TEXTAREA') render(true);
+  });
+
+  $('checkAllBtn').onclick = function(){
+    var n = 0;
+    filtered.forEach(function(it){ if(!st(it.id).c){ setSt(it.id, 'c', 1); n++; } });
+    toast(n + '개를 확인 처리했어요'); renderStats(); render(true);
+  };
+
+  $('csvBtn').onclick = function(){
+    var rows = [['브랜드','카테고리','상품명','가격','출시일','신규','처음 발견','마지막 확인','확인','관심','보관','메모','링크','이미지']];
+    filtered.forEach(function(it){
+      var s = st(it.id);
+      rows.push([brandLabel(it.brand), it.category, it.name, it.price == null ? '' : it.price, it.release || '', it.baseline ? '' : 'Y', it.firstSeen, it.lastSeen,
+        s.c ? 'Y' : '', s.s ? 'Y' : '', s.a ? 'Y' : '', s.m || '', it.url, it.img || '']);
+    });
+    var csv = '\ufeff' + rows.map(function(r){ return r.map(function(v){ v = String(v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(','); }).join('\r\n');
+    download(csv, '신상품_' + new Date().toISOString().slice(0,10) + '.csv', 'text/csv');
+  };
+
+  $('exportBtn').onclick = function(){
+    download(JSON.stringify({app:'newarrival-bot', savedAt:new Date().toISOString(), state:state}, null, 1), '신상품관리_백업_' + new Date().toISOString().slice(0,10) + '.json', 'application/json');
+  };
+  $('importBtn').onclick = function(){ $('importFile').click(); };
+  $('importFile').onchange = function(){
+    var f = this.files[0]; if(!f) return;
+    var rd = new FileReader();
+    rd.onload = function(){
+      try {
+        var d = JSON.parse(rd.result), inc = d.state || d, n = 0;
+        Object.keys(inc).forEach(function(id){ state[id] = Object.assign({}, state[id], inc[id]); n++; });
+        save(); renderStats(); render(true); toast(n + '개 상품 기록을 가져왔어요');
+      } catch(e){ toast('백업 파일을 읽지 못했어요'); }
+    };
+    rd.readAsText(f); this.value = '';
+  };
+
+  function download(text, name, type){
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], {type:type + ';charset=utf-8'}));
+    a.download = name; a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+  }
+
+  init();
+  setInterval(checkRunStatus, 5 * 60 * 1000);
+  document.addEventListener('visibilitychange', function(){ if(!document.hidden) checkRunStatus(); });
+})();
+</script>
+</body>
+</html>
