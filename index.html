@@ -84,7 +84,8 @@
   .panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 0;overflow:auto}
   table{width:100%;border-collapse:collapse}
   th,td{text-align:left;padding:10px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-  th{font-size:12px;color:var(--sub);font-weight:600;background:#fafbfc}
+  th{font-size:12px;color:var(--sub);font-weight:600;background:#fafbfc;white-space:nowrap}
+  td{white-space:nowrap} td.fail-list,td .fail-list{white-space:normal}
   tr:last-child td{border-bottom:0}
   td.num{font-variant-numeric:tabular-nums;text-align:right}
   th.num{text-align:right}
