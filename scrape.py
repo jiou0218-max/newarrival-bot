@@ -57,14 +57,15 @@ RELEASE_PATTERNS = {
     # 뉴에라(메이크샵): 상품정보 표 <div class="tb-left">출시일</div> … <div class="tb-left">2026/11/18</div>
     "NEW ERA": re.compile(r'출시일\s*</div>.{0,400}?(\d{4})[/.\-](\d{1,2})(?:[/.\-](\d{1,2}))?', re.S),
 }
-RELEASE_MAX = 900  # 한 번에 상세 페이지 최대 조회 수 (첫 실행 457개 기준)
+RELEASE_MAX = 200     # 한 번에 상세 페이지 최대 조회 수 (남은 건 다음 실행에서 이어서)
+RELEASE_BUDGET = 240  # 출시일 조회에 쓰는 최대 시간(초). 넘으면 멈추고 저장 → 실행 시간 초과 방지
 
 
 def fetch_release(item):
     """상품 상세 페이지에서 출시일 추출 → 'YYYY-MM-DD' 또는 'YYYY-MM'(MLB는 보통 월까지), 없으면 ''"""
     req = urllib.request.Request(item["url"], headers={
         "User-Agent": UA, "Accept": "text/html,application/xhtml+xml", "Accept-Language": "ko-KR,ko;q=0.9"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with urllib.request.urlopen(req, timeout=10) as r:
         html = r.read().decode("utf-8", "replace")
     m = RELEASE_PATTERNS.get(item["brand"], RELEASE_PATTERNS["MLB"]).search(html)
     if not m:
@@ -86,21 +87,30 @@ def fill_release(products, today):
         return
     found = failed = 0
 
+    deadline = time.monotonic() + RELEASE_BUDGET
+
     def one(p):
+        if time.monotonic() > deadline:
+            return p, "", TimeoutError("시간 예산 초과")  # 남은 건 다음 실행에서
         try:
-            return p, with_retry(lambda: fetch_release(p), f"출시일 {p['id']}", tries=2, waits=(5,)), None
+            return p, fetch_release(p), None  # 재시도 없음: 실패분은 다음 실행에서 다시
         except Exception as e:
             return p, "", e
 
-    with ThreadPoolExecutor(max_workers=6) as ex:
+    skipped = 0
+    with ThreadPoolExecutor(max_workers=8) as ex:
         for p, rel, err in ex.map(one, todo):
             if err:
-                failed += 1  # 접속 실패는 releaseChecked 없이 두고 다음 실행에서 재시도
+                if isinstance(err, TimeoutError) and str(err) == "시간 예산 초과":
+                    skipped += 1
+                else:
+                    failed += 1  # 접속 실패는 releaseChecked 없이 두고 다음 실행에서 재시도
                 continue
             p["release"] = rel
             p["releaseChecked"] = today
             found += bool(rel)
-    print(f"출시일: {len(todo)}개 조회 → {found}개 확인, {failed}개 접속 실패")
+    left = sum(1 for p in products.values() if not p.get("release") and not p.get("releaseChecked"))
+    print(f"출시일: {len(todo)}개 대상 → {found}개 확인, {failed}개 접속 실패, {skipped}개 시간 초과로 미룸 (남은 {left}개는 다음 실행)")
 
 
 def scrape_newera(t):
