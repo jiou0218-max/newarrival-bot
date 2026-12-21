@@ -7,6 +7,7 @@ from urllib.parse import urljoin, urlparse, parse_qs
 from playwright.sync_api import sync_playwright
 
 KST = dt.timezone(dt.timedelta(hours=9))
+SAMPLES = {}  # 진단용: 페이지별 원본 카드 일부
 OUT = Path("data"); DEBUG = Path("debug")
 
 MLB = "https://www.mlb-korea.com"
@@ -54,10 +55,9 @@ EXTRACT_JS = r"""
 (pat) => {
   const re = new RegExp(pat, 'i');
   const out = [];
-  const seen = new Set();
   for (const a of document.querySelectorAll('a[href]')) {
     const href = a.href;
-    if (!re.test(href) || seen.has(href)) continue;
+    if (!re.test(href)) continue;
     // 상품 카드 컨테이너: 이미지와 텍스트를 함께 가진 가장 가까운 조상
     let card = a;
     for (let i = 0; i < 5 && card.parentElement; i++) {
@@ -67,11 +67,13 @@ EXTRACT_JS = r"""
     const img = card.querySelector('img');
     const text = (card.innerText || '').replace(/\s+/g, ' ').trim();
     if (!img && text.length < 3) continue;
-    seen.add(href);
+    const own = a.querySelector('img');
     out.push({
       href,
       alt: img ? (img.alt || '') : '',
-      img: img ? (img.currentSrc || img.src || img.dataset.src || img.dataset.original || '') : '',
+      img: img ? (img.dataset.original || img.dataset.src || img.currentSrc || img.src || '') : '',
+      own_img: !!own,
+      atext: (a.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 200),
       text: text.slice(0, 300),
       title: a.title || a.getAttribute('aria-label') || '',
     });
@@ -110,14 +112,37 @@ def jsonld_items(page):
     return items
 
 
-def clean_name(card):
-    for cand in (card["alt"], card["title"]):
-        if cand and len(cand) > 2:
-            return cand.strip()
-    t = card["text"]
-    t = re.sub(r"(?<![A-Za-z])(NEW|BEST|SALE|SOLD\s*OUT|review\s*\d*)(?![A-Za-z])|신상품|품절|\d{2}(FW|SS)", " ", t, flags=re.I)
-    t = PRICE.sub(" ", t)
-    return re.sub(r"\s+", " ", t).strip()[:80]
+GENERIC = re.compile(r"섬네일|썸네일|thumbnail|^이미지$|^image$|^상품$|^product", re.I)
+NOISE = re.compile(r"(?<![A-Za-z])(NEW|BEST|SALE|HOT|SOLD\s*OUT|review\s*\d*|\d+\s*%)(?![A-Za-z])|신상품|품절|\d{2}(FW|SS)|리뷰\s*\d*|\[즉시\s*배송\]", re.I)
+
+
+def tidy(t):
+    t = PRICE.sub(" ", t or "")
+    t = NOISE.sub(" ", t)
+    return re.sub(r"\s+", " ", t).strip(" ·|")
+
+
+def best_name(group):
+    """같은 상품을 가리키는 링크들 중 가장 그럴듯한 이름 선택"""
+    cands = []
+    for c in group:
+        for v in (c["alt"], c["title"], c["atext"]):
+            v = tidy(v)
+            if v and not GENERIC.search(v) and 2 < len(v) <= 70:
+                cands.append(v)
+    if cands:
+        # 가장 자주 나온 이름, 동률이면 더 긴 것
+        return max(set(cands), key=lambda v: (cands.count(v), len(v)))
+    t = tidy(group[0]["text"])
+    return t[:70] if 2 < len(t) <= 90 else ""
+
+
+def is_junk(name, img):
+    if not img or img.lower().endswith(".svg"):
+        return True
+    if name.startswith("[~") or re.search(r"할인|증정|쿠폰|이벤트|베네핏", name):
+        return True
+    return False
 
 
 def scrape_target(page, t, net_log):
@@ -129,26 +154,42 @@ def scrape_target(page, t, net_log):
     page.screenshot(path=str(DEBUG / f"{t['brand'][:3]}_{slug}.png"), full_page=False)
     (DEBUG / f"{t['brand'][:3]}_{slug}.html").write_text(page.content(), encoding="utf-8")
 
+    # 페이지 제목으로 카테고리명 확정 (예: "MLB 모자 신상 | MLB 공식 온라인몰" → "모자 신상")
+    if t.get("auto_name"):
+        title = page.title().split("|")[0].strip()
+        title = re.sub(r"^MLB\s*", "", title).strip()
+        if title:
+            t["category"] = title
+
     cards = page.evaluate(EXTRACT_JS, PRODUCT_HREF.pattern)
     ld = {i["name"]: i for i in jsonld_items(page) if i["name"]}
     host = urlparse(t["url"]).netloc
-    items = []
+    groups = {}
     for c in cards:
         if urlparse(c["href"]).netloc not in (host, host.replace("www.", "")):
             continue
-        name = clean_name(c)
-        if not name:
+        groups.setdefault(product_id(t["brand"], c["href"]), []).append(c)
+
+    items, sample = [], []
+    for pid, g in groups.items():
+        name = best_name(g)
+        img_c = next((c for c in g if c["own_img"] and c["img"]), g[0])
+        img = urljoin(t["url"], img_c["img"]) if img_c["img"] else ""
+        if not name or is_junk(name, img):
             continue
-        prices = PRICE.findall(c["text"])
+        prices = [p for c in g for p in PRICE.findall(c["text"])]
         price = prices[-1].replace(",", "") if prices else ""
         if not price and name in ld:
             price = ld[name]["price"]
+        url = g[0]["href"].split("&scode")[0]
         items.append({
-            "id": product_id(t["brand"], c["href"]),
-            "brand": t["brand"], "category": t["category"],
+            "id": pid, "brand": t["brand"], "category": t["category"],
             "name": name, "price": int(price) if price.isdigit() else None,
-            "url": c["href"], "img": urljoin(t["url"], c["img"]) if c["img"] else "",
+            "url": url, "img": img,
         })
+        if len(sample) < 3:
+            sample.append(g[:3])
+    SAMPLES[t["url"]] = sample
     # 카드 추출이 비었으면 JSON-LD로 대체
     if not items:
         for i in ld.values():
@@ -178,8 +219,8 @@ def discover_mlb_new(page):
         path = urlparse(l["href"]).path
         if re.search(r"/display/MBMB\d{2}NEW$", path) and l["href"] not in known:
             known.add(l["href"])
-            found.append({"brand": "MLB", "category": (l["text"] or path.split("/")[-1]) + " 신상",
-                          "url": f"{MLB}{path}"})
+            found.append({"brand": "MLB", "category": path.split("/")[-1],
+                          "url": f"{MLB}{path}", "auto_name": True})
     return found
 
 
@@ -193,14 +234,16 @@ def main():
         page = ctx.new_page()
         targets = TARGETS + discover_mlb_new(page)
         for t in targets:
-            rec = {**t, "ok": False, "count": 0, "error": ""}
+            rec = {"ok": False, "count": 0, "error": ""}
             try:
                 items = scrape_target(page, t, net_log)
+                rec = {k: v for k, v in t.items() if k != "auto_name"} | rec
                 for it in items:
                     all_items.setdefault(it["id"], it)
                 rec.update(ok=bool(items), count=len(items),
                            error="" if items else "상품 0개 (차단 또는 페이지 구조 변경 가능)")
             except Exception as e:
+                rec = {k: v for k, v in t.items() if k != "auto_name"} | rec
                 rec["error"] = f"{type(e).__name__}: {e}"[:300]
             print(f"[{rec['brand']}] {rec['category']}: {rec['count']}개 {rec['error']}")
             sources.append(rec)
@@ -213,6 +256,7 @@ def main():
     body = json.dumps(result, ensure_ascii=False, indent=1)
     (OUT / "latest.json").write_text(body, encoding="utf-8")
     (OUT / "history" / f"{now:%Y-%m-%d}.json").write_text(body, encoding="utf-8")
+    (OUT / "debug_samples.json").write_text(json.dumps(SAMPLES, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"총 {len(all_items)}개 저장")
     if not all_items:
         sys.exit(1)  # 전부 실패 시 워크플로 실패 표시
