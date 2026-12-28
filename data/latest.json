@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-21T17:16:27+09:00",
+ "run_at": "2026-12-28T10:06:53+09:00",
  "sources": [
   {
    "brand": "MLB",
@@ -46,7 +46,7 @@
    "category": "여성 신상",
    "url": "https://www.mlb-korea.com/display/MBMB01NEW",
    "ok": true,
-   "count": 51,
+   "count": 52,
    "error": ""
   },
   {
@@ -78,7 +78,7 @@
    "category": "키즈 신상",
    "url": "https://www.mlb-korea.com/display/MBMB06NEW",
    "ok": true,
-   "count": 48,
+   "count": 49,
    "error": ""
   }
  ],
@@ -2136,6 +2136,114 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050021483.jpg?1657000568"
   },
   {
+   "id": "mlb-3fpta0771-09mgm",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 피케 세미와이드 팬츠 뉴욕 메츠",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3FPTA0771-09MGM?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTA077109MGM/7065ADDCA4C547D8A3A0D8D7060BC8D6.png"
+  },
+  {
+   "id": "mlb-3fpta0871-13brd",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 골지 스커트 레이어드 플레어 팬츠 샌디에이고 파드리스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FPTA0871-13BRD?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTA087113BRD/9B7FF4BD1DD14EF8957DD2ED643A7296.png"
+  },
+  {
+   "id": "mlb-3fpta0371-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 베이직 스몰로고 레이스 세미와이드 팬츠 뉴욕양키스",
+   "price": 119000,
+   "url": "https://www.mlb-korea.com/product-detail/3FPTA0371-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTA037150SBS/ABDF06EAF4B54B9EBE87DEBEC9FB2630.png"
+  },
+  {
+   "id": "mlb-3apta0371-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "베이직 양면지 커브드와이드 팬츠 뉴욕양키스",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3APTA0371-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3APTA037150BKS/C64086F79EDC4BED9F7141CCEAAD83B7.png"
+  },
+  {
+   "id": "mlb-3amts0671-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "빈티지 스트릿 그래픽 맨투맨 뉴욕양키스",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3AMTS0671-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS067150SBS/E95CADB7629C4EE9A84168E8D7FA2404.png"
+  },
+  {
+   "id": "mlb-3fmta0371-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 오프숄더 맨투맨 뉴욕양키스",
+   "price": 89000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0371-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA037150SBS/35C7080A196B42EC9D683A8F0AEFA386.png"
+  },
+  {
+   "id": "mlb-3fmta0371-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 오프숄더 맨투맨 뉴욕양키스",
+   "price": 89000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0371-50BKS",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA037150SBS/35C7080A196B42EC9D683A8F0AEFA386.png"
+  },
+  {
+   "id": "mlb-3fhda0171-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 베이직 슬림핏 후드티 뉴욕양키스",
+   "price": 99000,
+   "url": "https://www.mlb-korea.com/product-detail/3FHDA0171-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FHDA017150BKS/05BC6292F63943528281018DB82993AF.png"
+  },
+  {
+   "id": "mlb-3fmta0571-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 메탈 오프숄더 맨투맨 뉴욕양키스",
+   "price": 99000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0571-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA057150BKS/C1A511D5CF524FACAEF53D2A4CA73A6A.png"
+  },
+  {
+   "id": "mlb-3ftra0571-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 스포티브 골지 슬림핏 후드 집업 뉴욕양키스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FTRA0571-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTRA057150SBS/651EE0D613734F3A9E701374BCAACA1D.png"
+  },
+  {
+   "id": "mlb-3ftra0771-09crs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 벌룬핏 후드 집업 뉴욕 메츠",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FTRA0771-09CRS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTRA077109CRS/9886B6CC95C24576A9EAA783C0A5550E.png"
+  },
+  {
+   "id": "mlb-3fmta0171-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 베이직 스몰레터링 브이넥 맨투맨 뉴욕양키스",
+   "price": 89000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0171-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA017150SBS/5421F3AEBDD8435180103CD1719D15C2.png"
+  },
+  {
    "id": "mlb-3atra0271-50bks",
    "brand": "MLB",
    "category": "여성 신상",
@@ -2277,7 +2385,7 @@
    "name": "뉴이어 뜨개 양 세미오버핏 반팔 티셔츠 뉴욕양키스",
    "price": 69000,
    "url": "https://www.mlb-korea.com/product-detail/3ATSS2271-50BKS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATSS227150BKS/thnail/5851B839F4894C299FD7F7346B1BD213.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATSS227150BKS/thnail/3E320DADC0614F519B5905E910417F6A.png"
   },
   {
    "id": "mlb-3ftss2371-07ivs",
@@ -2295,7 +2403,7 @@
    "name": "뉴이어 그래픽 양 맨투맨 뉴욕양키스",
    "price": 119000,
    "url": "https://www.mlb-korea.com/product-detail/3AMTS0471-50BKS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS047150BKS/thnail/DA1C5DA3E8BF457B9476B801C9F08DD9.png"
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS047150BKS/thnail/519972A53C5E4F95B6893E3FDC53B556.png"
   },
   {
    "id": "mlb-3adjb2366-50bks",
@@ -2498,100 +2606,46 @@
   {
    "id": "mlb-3adjb6666-43bgd",
    "brand": "MLB",
-   "category": "여성 신상",
+   "category": "남성 신상",
    "name": "베이직 커브 후드 패딩 보스턴 레드삭스",
    "price": 319000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJB6666-43BGD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ADJB6666-43BGD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB666643BGD/thnail/6A3FE8B0073C4DB18F944DB52825077A.png"
   },
   {
    "id": "mlb-3adjb2466-45sbp",
    "brand": "MLB",
-   "category": "여성 신상",
+   "category": "남성 신상",
    "name": "고프코어 립스탑 후드 구스 커브패딩 클리블랜드 가디언스",
    "price": 419000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJB2466-45SBP?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ADJB2466-45SBP?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB246645SBP/crop/21984/38.jpg"
-  },
-  {
-   "id": "mlb-3fjpb0566-50bks",
-   "brand": "MLB",
-   "category": "여성 신상",
-   "name": "여성 페이크 퍼 바시티자켓 뉴욕양키스",
-   "price": 299000,
-   "url": "https://www.mlb-korea.com/product-detail/3FJPB0566-50BKS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FJPB056650BKS/crop/20584/38.jpg"
   },
   {
    "id": "mlb-3awpb4166-43cas",
    "brand": "MLB",
-   "category": "여성 신상",
+   "category": "남성 신상",
    "name": "베이직 코듀로이 본딩 기모 커브드 와이드 팬츠 보스턴 레드삭스",
    "price": 159000,
-   "url": "https://www.mlb-korea.com/product-detail/3AWPB4166-43CAS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AWPB4166-43CAS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWPB416643CAS/thnail/90312D4061F6477DAB91814DD5E0FF1A.png"
-  },
-  {
-   "id": "mlb-3fjpb0264-07bks",
-   "brand": "MLB",
-   "category": "여성 신상",
-   "name": "여성 유광 자켓 LA다저스",
-   "price": 249000,
-   "url": "https://www.mlb-korea.com/product-detail/3FJPB0264-07BKS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FJPB026407BKS/crop/20578/38.jpg"
-  },
-  {
-   "id": "mlb-3fptb0566-50crs",
-   "brand": "MLB",
-   "category": "여성 신상",
-   "name": "여성 베이직 스몰로고 골지 벨로아 세미와이드 팬츠 뉴욕양키스",
-   "price": 119000,
-   "url": "https://www.mlb-korea.com/product-detail/3FPTB0566-50CRS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FPTB056650CRS/thnail/2FDC15D2294D478690ED806452766288.png"
-  },
-  {
-   "id": "mlb-3fkpb1164-43mgs",
-   "brand": "MLB",
-   "category": "여성 신상",
-   "name": "여성 베이직 오프숄더 스웨터 풀오버 보스턴 레드삭스",
-   "price": 139000,
-   "url": "https://www.mlb-korea.com/product-detail/3FKPB1164-43MGS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FKPB116443MGS/thnail/E091BE906C1E49138ED30D8D584493E6.jpg"
-  },
-  {
-   "id": "mlb-3fmtb0366-07crs",
-   "brand": "MLB",
-   "category": "여성 신상",
-   "name": "여성 베이직 스포티브 부클 플리스 맨투맨 LA다저스",
-   "price": 119000,
-   "url": "https://www.mlb-korea.com/product-detail/3FMTB0366-07CRS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FMTB036607CRS/crop/8288/38.jpg"
-  },
-  {
-   "id": "mlb-3fkpb1064-07ldp",
-   "brand": "MLB",
-   "category": "여성 신상",
-   "name": "여성 베이직 플러피 스웨터 풀오버 LA다저스",
-   "price": 169000,
-   "url": "https://www.mlb-korea.com/product-detail/3FKPB1064-07LDP?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FKPB106407LDP/thnail/A5FD819891544CA6A0020DD86F2EE88E.png"
   },
   {
    "id": "mlb-3atrb0466-50ord",
    "brand": "MLB",
-   "category": "여성 신상",
+   "category": "남성 신상",
    "name": "베이직 플리스 후드집업 뉴욕양키스",
    "price": 169000,
-   "url": "https://www.mlb-korea.com/product-detail/3ATRB0466-50ORD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ATRB0466-50ORD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATRB046650ORD/crop/22269/38.jpg"
   },
   {
    "id": "mlb-3atsb2364-07cgd",
    "brand": "MLB",
-   "category": "여성 신상",
+   "category": "남성 신상",
    "name": "베이직 울블랜드 레귤러핏 등판 그래픽 긴팔 티셔츠 LA다저스",
    "price": 89000,
-   "url": "https://www.mlb-korea.com/product-detail/3ATSB2364-07CGD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ATSB2364-07CGD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATSB236407CGD/thnail/19E668D375E447ED9596419C6FB612D7.jpg"
   },
   {
@@ -2755,15 +2809,6 @@
    "price": 129000,
    "url": "https://www.mlb-korea.com/product-detail/3AHDB0166-50BKS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHDB016650BKS/crop/7696/38.jpg"
-  },
-  {
-   "id": "mlb-3ahdb0864-50crs",
-   "brand": "MLB",
-   "category": "남성 신상",
-   "name": "베이직 셰리프 빅 레터링 로고 후드티 뉴욕양키스",
-   "price": 129000,
-   "url": "https://www.mlb-korea.com/product-detail/3AHDB0864-50CRS?category=MBMB02NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHDB086450CRS/thnail/5D9BC22513C54A4880D36780C7ABA809.jpg"
   },
   {
    "id": "mlb-3acvbl16n-50sas",
@@ -3765,6 +3810,33 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETB046N00SIS/thnail/D5F4E842F1F448858D653DC8876C799B.png"
   },
   {
+   "id": "mlb-7aetb017n-43rds",
+   "brand": "MLB",
+   "category": "키즈 신상",
+   "name": "시그니처 볼캡 키링 보스턴 레드삭스",
+   "price": 29000,
+   "url": "https://www.mlb-korea.com/product-detail/7AETB017N-43RDS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7AETB017N43RDS/thnail/6CE2C36ECDD741AFACEEB0A55C120CFF.png"
+  },
+  {
+   "id": "mlb-7aetb017n-14bks",
+   "brand": "MLB",
+   "category": "키즈 신상",
+   "name": "시그니처 볼캡 키링 보스턴 레드삭스",
+   "price": 29000,
+   "url": "https://www.mlb-korea.com/product-detail/7AETB017N-14BKS",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7AETB017N43RDS/thnail/6CE2C36ECDD741AFACEEB0A55C120CFF.png"
+  },
+  {
+   "id": "mlb-7acpb057n-50pkl",
+   "brand": "MLB",
+   "category": "키즈 신상",
+   "name": "시그니처 볼캡 뉴욕양키스",
+   "price": 39000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPB057N-50PKL?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB057N50PKL/thnail/B652726FE656454DB0276E644EC6C73D.png"
+  },
+  {
    "id": "mlb-7ashcr17n-50bks",
    "brand": "MLB",
    "category": "키즈 신상",
@@ -3871,15 +3943,6 @@
    "price": 43000,
    "url": "https://www.mlb-korea.com/product-detail/7ACPB067N-50NYS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB067N50NYS/thnail/E44DDC7449C74C8184A1563D75FD3F72.png"
-  },
-  {
-   "id": "mlb-7acpb057n-50grs",
-   "brand": "MLB",
-   "category": "키즈 신상",
-   "name": "시그니처 볼캡 뉴욕양키스",
-   "price": 39000,
-   "url": "https://www.mlb-korea.com/product-detail/7ACPB057N-50GRS?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB057N50GRS/thnail/A2DF9F0965D5417898B59FCF7DB3D7D9.png"
   },
   {
    "id": "mlb-7ashcr27n-50pks",
@@ -4186,15 +4249,6 @@
    "price": 89000,
    "url": "https://www.mlb-korea.com/product-detail/7AMTB1366-07MGS?category=MBMB06NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTB136607MGS/thnail/B5C240A798C84DDBBDDB72121693D012.png"
-  },
-  {
-   "id": "mlb-7awpb1966-07mgm",
-   "brand": "MLB",
-   "category": "키즈 신상",
-   "name": "아웃도어 루즈 포켓 융기모 우븐팬츠 LA다저스",
-   "price": 99000,
-   "url": "https://www.mlb-korea.com/product-detail/7AWPB1966-07MGM?category=MBMB06NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWPB196607MGM/thnail/E96B3C003BDE444C8599C1B4DBFF47A5.png"
   }
  ]
 }

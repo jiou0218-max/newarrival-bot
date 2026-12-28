@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T17:16:27+09:00",
+ "updated_at": "2026-12-28T10:06:53+09:00",
  "baselined_sources": [
   "https://www.mlb-korea.com/display/MBMB01NEW",
   "https://www.mlb-korea.com/display/MBMB02NEW",
@@ -540,6 +540,110 @@
      "error": ""
     }
    ]
+  },
+  {
+   "runAt": "2026-12-28T10:06:53+09:00",
+   "week": "2026-12-28",
+   "newCount": 15,
+   "newIds": [
+    "mlb-3fpta0771-09mgm",
+    "mlb-3fpta0871-13brd",
+    "mlb-3fpta0371-50sbs",
+    "mlb-3apta0371-50bks",
+    "mlb-3amts0671-50sbs",
+    "mlb-3fmta0371-50sbs",
+    "mlb-3fmta0371-50bks",
+    "mlb-3fhda0171-50bks",
+    "mlb-3fmta0571-50bks",
+    "mlb-3ftra0571-50sbs",
+    "mlb-3ftra0771-09crs",
+    "mlb-3fmta0171-50sbs",
+    "mlb-7aetb017n-43rds",
+    "mlb-7aetb017n-14bks",
+    "mlb-7acpb057n-50pkl"
+   ],
+   "sources": [
+    {
+     "brand": "MLB",
+     "category": "모자 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB03NEW",
+     "ok": true,
+     "count": 54,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Men 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=249",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Women 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=250",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "Kids 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=091",
+     "ok": true,
+     "count": 80,
+     "error": ""
+    },
+    {
+     "brand": "NEW ERA",
+     "category": "BlackLabel 신상품",
+     "url": "https://www.neweracapkorea.com/shop/shopbrand.html?type=P&xcode=248",
+     "ok": true,
+     "count": 14,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "여성 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB01NEW",
+     "ok": true,
+     "count": 52,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "남성 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB02NEW",
+     "ok": true,
+     "count": 51,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "신발 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB04NEW",
+     "ok": true,
+     "count": 56,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "가방 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB05NEW",
+     "ok": true,
+     "count": 55,
+     "error": ""
+    },
+    {
+     "brand": "MLB",
+     "category": "키즈 신상",
+     "url": "https://www.mlb-korea.com/display/MBMB06NEW",
+     "ok": true,
+     "count": 49,
+     "error": ""
+    }
+   ]
   }
  ],
  "products": {
@@ -553,7 +657,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ACPB207N50INS/270DE7A65D694120AA97BBCFCB61CF5C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -568,7 +672,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWMB046650BKS/5A2104D6FCF14F7194B25C737F9CE7F6.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -583,7 +687,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHTB046650BKS/thnail/A29D262C16D94A9C9687D606BD532477.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -598,7 +702,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB406N50CGS/2AF8C9701DDE42E5800F0ED5A1C6EB80.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -613,7 +717,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWMB026607BLM/thnail/C6FEE0EDABAB4D0A8659603B5FA099E9.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -628,7 +732,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB386N50BKS/thnail/8291391A40984D15BE217BB177C5F624.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2027-02",
    "releaseChecked": "2026-12-21"
@@ -643,7 +747,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB096N50RDS/thnail/389470B58FA4414184808E3CEA3BB19C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -658,7 +762,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB096N50RDS/thnail/389470B58FA4414184808E3CEA3BB19C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -673,7 +777,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWMB016650BKS/thnail/A397D5A864C64C60B50B981907C55E56.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -688,7 +792,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWMB036607CRS/thnail/FA3E97B51ADB4960977BF78A7B1DE02C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -703,7 +807,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNBM26607CGS/F5798A4CB017476F8EAB829EC017CEB6.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -718,7 +822,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWMB906650CRP/thnail/828F686B55454A359E350063E25AA89C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -733,7 +837,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB146607CRD/crop/7557/166.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -748,7 +852,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB156650CRS/thnail/8AA31A5D0ACD408C96819241724F7A8F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -763,7 +867,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB086607CRS/thnail/46EE99EA34E5427ABC476C7B88E4254D.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -778,7 +882,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ACPB026607LBL/thnail/12D7BF87E1BC4B479542777BE19D5C7E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -793,7 +897,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHTB086650BGL/thnail/C40DB408D1024F30B48A57578FE5C5E9.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -808,7 +912,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ACPB066607BGL/thnail/0458191E1B734C3D97440AA355AB0341.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -823,7 +927,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ACPB016643BRS/thnail/F30A78F6920D43E8B60BA31EBD72B67F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -838,7 +942,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV036643NYM/thnail/03FB70D2E64346CBBB6FB585D9F8E86C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -853,7 +957,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB166N50CGS/thnail/944ABEA9C0FA4693A6771DC3672C8D67.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -868,7 +972,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB366N07GRP/thnail/0B9A06E91C644E8A9074D2A87FF76CD7.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -883,7 +987,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB076650BKS/thnail/C39C6BFBE19242E1A86D51C59E55CFAE.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -898,7 +1002,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M21N3ACP6601N50SBL/thnail/4886B436C9AC40EE905E4C085EABAF7C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -913,7 +1017,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB266N50CGS/thnail/904F0CEE1CF242FC9AADB8FCC0D5DEDE.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -928,7 +1032,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV076650CRS/5213DF383273488BB2FD063D6DCF20CF.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -943,7 +1047,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB066N43BRS/thnail/4298CA8F5BA5431A89DDCB721D077675.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2027-01",
    "releaseChecked": "2026-12-21"
@@ -958,7 +1062,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB046607CRS/thnail/3B0F8534CFAB4AB39ADB61212E364ACA.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -973,7 +1077,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB126609CRS/thnail/0B05EF691B0448E592B53184E34BA90D.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -988,7 +1092,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNV016607VOL/130325D0189C4462A2F21B04D0BFFAD0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1003,7 +1107,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB166610PKD/thnail/324FC97FE5324FCBB5ED0F68156D7258.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1018,7 +1122,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB166610PKD/thnail/324FC97FE5324FCBB5ED0F68156D7258.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1033,7 +1137,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB106613SAD/46C93B671B5C40AF9B417D29C12F71CC.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1048,7 +1152,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB016650CRD/crop/7545/166.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1063,7 +1167,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABN0166607PKS/thnail/883C63FFFB354970B1A716D83EFD4D73.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -1078,7 +1182,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB036650BKS/crop/7548/166.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1093,7 +1197,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB176650BKS/crop/7569/166.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1108,7 +1212,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB186650BKS/thnail/C93E19824D6E4D52AEDF9EC29BFEAF6C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -1123,7 +1227,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB296N50BKS/thnail/0619907316A14BCA86F0175D0069A29B.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -1138,7 +1242,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ACPB326650CRS/thnail/FC6C0FD150B34DB9ABE9908382470ED8.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -1153,7 +1257,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB116650NYD/thnail/5227ADB88EAC4102B01660F11B4DDE23.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -1168,7 +1272,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB116650NYD/thnail/5227ADB88EAC4102B01660F11B4DDE23.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -1183,7 +1287,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ABNB096650LDP/thnail/E87A26ED07FE4BA6B5A6C2DDAC186FB5.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -1198,7 +1302,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB916N50CRP/thnail/86E7BB7BF6AE4DE3AAB625E1B4020536.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -1213,7 +1317,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ACPB276650COL/crop/21974/166.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-12",
    "releaseChecked": "2026-12-21"
@@ -1228,7 +1332,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ACPB245N07GRP/thnail/2C5804A398624BA78BE9E36226EEF87C.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -1243,7 +1347,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ACPB245N07GRP/thnail/2C5804A398624BA78BE9E36226EEF87C.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-03",
    "releaseChecked": "2026-12-21"
@@ -1258,7 +1362,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPV216N07RBS/thnail/A2D1FEBE687F4601B97009CAA678143F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1273,7 +1377,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPV246N43BRD/thnail/D2F68EEEA2E84AF2A226C94F28E52DCC.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-12",
    "releaseChecked": "2026-12-21"
@@ -1288,7 +1392,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB356N10PKD/thnail/DC255B08D7DD4647B0C7D757471C7139.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -1303,7 +1407,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB346N07BKS/thnail/13BC40314E2C4A4CB0DD16C0C99CEEF6.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -1318,7 +1422,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPBB26N07NYS/thnail/A8E398C5FD8D41E6BC4A372F8C1A1424.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -1333,7 +1437,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB206N50BKS/thnail/40139CF4BC5A49908C204DBF60CADD5E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -1348,7 +1452,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACPB336N50SAM/thnail/CE22E658B16640BCAAF5DC2E9941C3FB.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -1363,7 +1467,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600060013353.jpg?1794978913",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-18",
    "releaseChecked": "2026-12-21"
@@ -1378,7 +1482,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2800000000073.jpg?1794959916",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-18",
    "releaseChecked": "2026-12-21"
@@ -1393,7 +1497,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2800000000063.jpg?1794959887",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-18",
    "releaseChecked": "2026-12-21"
@@ -1408,7 +1512,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2800000000053.jpg?1794959854",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-18",
    "releaseChecked": "2026-12-21"
@@ -1423,7 +1527,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007613.jpg?1794806063",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-16",
    "releaseChecked": "2026-12-21"
@@ -1438,7 +1542,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007593.jpg?1794806027",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-16",
    "releaseChecked": "2026-12-21"
@@ -1453,7 +1557,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007583.jpg?1794805991",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-16",
    "releaseChecked": "2026-12-21"
@@ -1468,7 +1572,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007573.jpg?1794804764",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1483,7 +1587,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007563.jpg?1794804737",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1498,7 +1602,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007553.jpg?1794804702",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-16",
    "releaseChecked": "2026-12-21"
@@ -1513,7 +1617,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030913.jpg?1794804094",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-16",
    "releaseChecked": "2026-12-21"
@@ -1528,7 +1632,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030903.jpg?1794804043",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-16",
    "releaseChecked": "2026-12-21"
@@ -1543,7 +1647,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007513.jpg?1794553486",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1558,7 +1662,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007503.jpg?1794553512",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1573,7 +1677,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007493.jpg?1794553534",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1588,7 +1692,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007483.jpg?1794553181",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-10",
    "releaseChecked": "2026-12-21"
@@ -1603,7 +1707,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007473.jpg?1794553153",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-10",
    "releaseChecked": "2026-12-21"
@@ -1618,7 +1722,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007463.jpg?1794553130",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-10",
    "releaseChecked": "2026-12-21"
@@ -1633,7 +1737,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007453.jpg?1794543759",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1648,7 +1752,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007443.jpg?1794543784",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1663,7 +1767,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007433.jpg?1794543808",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1678,7 +1782,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007423.jpg?1794543515",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1693,7 +1797,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007403.jpg?1794543483",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1708,7 +1812,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0050020007393.jpg?1794543460",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-09",
    "releaseChecked": "2026-12-21"
@@ -1723,7 +1827,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000253.jpg?1794447890",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1738,7 +1842,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000243.jpg?1794447865",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1753,7 +1857,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000233.jpg?1794447838",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1768,7 +1872,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000223.jpg?1794447810",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1783,7 +1887,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000213.jpg?1794447782",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1798,7 +1902,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000203.jpg?1794447749",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1813,7 +1917,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000193.jpg?1794447724",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1828,7 +1932,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2820000000183.jpg?1794447697",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-07",
    "releaseChecked": "2026-12-21"
@@ -1843,7 +1947,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017813.jpg?1796107087",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-14",
    "releaseChecked": "2026-12-21"
@@ -1858,7 +1962,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017803.jpg?1796107064",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-14",
    "releaseChecked": "2026-12-21"
@@ -1873,7 +1977,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017793.jpg?1793667007",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-20",
    "releaseChecked": "2026-12-21"
@@ -1888,7 +1992,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017783.jpg?1793666984",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-20",
    "releaseChecked": "2026-12-21"
@@ -1903,7 +2007,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005623.jpg?1793600340",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-14",
    "releaseChecked": "2026-12-21"
@@ -1918,7 +2022,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005603.jpg?1793600294",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-14",
    "releaseChecked": "2026-12-21"
@@ -1933,7 +2037,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005593.jpg?1793600256",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-14",
    "releaseChecked": "2026-12-21"
@@ -1948,7 +2052,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005583.jpg?1793600200",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-14",
    "releaseChecked": "2026-12-21"
@@ -1963,7 +2067,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017773.jpg?1793598922",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-15",
    "releaseChecked": "2026-12-21"
@@ -1978,7 +2082,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017763.jpg?1793598888",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-15",
    "releaseChecked": "2026-12-21"
@@ -1993,7 +2097,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017753.jpg?1793598839",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-15",
    "releaseChecked": "2026-12-21"
@@ -2008,7 +2112,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017743.jpg?1793598801",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-15",
    "releaseChecked": "2026-12-21"
@@ -2023,7 +2127,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017733.jpg?1793683452",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-15",
    "releaseChecked": "2026-12-21"
@@ -2038,7 +2142,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017723.jpg?1793598443",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-15",
    "releaseChecked": "2026-12-21"
@@ -2053,7 +2157,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017713.jpg?1793598399",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-02",
    "releaseChecked": "2026-12-21"
@@ -2068,7 +2172,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017703.jpg?1793598353",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11-02",
    "releaseChecked": "2026-12-21"
@@ -2083,7 +2187,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012323.jpg?1793172453",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-28",
    "releaseChecked": "2026-12-21"
@@ -2098,7 +2202,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012303.jpg?1793172387",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-29",
    "releaseChecked": "2026-12-21"
@@ -2113,7 +2217,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017693.jpg?1793259578",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2128,7 +2232,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017683.jpg?1793259668",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2143,7 +2247,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017673.jpg?1793259634",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2158,7 +2262,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017663.jpg?1793259606",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-30",
    "releaseChecked": "2026-12-21"
@@ -2173,7 +2277,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590050005543.jpg?1793865046",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-30",
    "releaseChecked": "2026-12-21"
@@ -2188,7 +2292,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590050005533.jpg?1793259549",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-30",
    "releaseChecked": "2026-12-21"
@@ -2203,7 +2307,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590050005503.jpg?1793259518",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-30",
    "releaseChecked": "2026-12-21"
@@ -2218,7 +2322,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590050005483.jpg?1793259488",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-30",
    "releaseChecked": "2026-12-21"
@@ -2233,10 +2337,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030070000143.jpg?1793684714",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-10-28",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11264189": {
    "id": "ne-11264189",
@@ -2248,10 +2352,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590030000363.jpg?1793149232",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-10-28",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11264169": {
    "id": "ne-11264169",
@@ -2263,7 +2367,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0680080000553.jpg?1792647422",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2278,7 +2382,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0680080000543.jpg?1792647315",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2293,7 +2397,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0680080000533.jpg?1792646810",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2308,7 +2412,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0680080000523.jpg?1792646539",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2323,7 +2427,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017603.jpg?1792646358",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2338,7 +2442,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600010017593.jpg?1792646301",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2353,7 +2457,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600030006653.jpg?1792645144",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2368,7 +2472,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600030006643.jpg?1792645118",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2383,7 +2487,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600030006633.jpg?1792645096",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2398,7 +2502,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600030006623.jpg?1792645069",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2413,7 +2517,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0630010001033.jpg?1792643869",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2428,7 +2532,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0630010001013.jpg?1792643789",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2443,7 +2547,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600060013343.jpg?1792473853",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-20",
    "releaseChecked": "2026-12-21"
@@ -2458,7 +2562,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030763.jpg?1792473566",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-20",
    "releaseChecked": "2026-12-21"
@@ -2473,7 +2577,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030743.jpg?1792473036",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2488,7 +2592,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590050005433.jpg?1792472804",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-20",
    "releaseChecked": "2026-12-21"
@@ -2503,7 +2607,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0590050005413.jpg?1792472617",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2518,7 +2622,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005573.jpg?1792471786",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2533,7 +2637,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0600050005553.jpg?1792471759",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2548,7 +2652,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0030010030723.jpg?1792471737",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10-22",
    "releaseChecked": "2026-12-21"
@@ -2563,7 +2667,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038123.jpg?1790729626",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-30",
    "releaseChecked": "2026-12-21"
@@ -2578,7 +2682,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038113.jpg?1790729554",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-30",
    "releaseChecked": "2026-12-21"
@@ -2593,7 +2697,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038103.jpg?1790729459",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-29",
    "releaseChecked": "2026-12-21"
@@ -2608,7 +2712,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038083.jpg?1789538205",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-16",
    "releaseChecked": "2026-12-21"
@@ -2623,7 +2727,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038073.jpg?1789538150",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-16",
    "releaseChecked": "2026-12-21"
@@ -2638,7 +2742,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038063.jpg?1789538090",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-16",
    "releaseChecked": "2026-12-21"
@@ -2653,10 +2757,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025943.jpg?1789448740",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263883": {
    "id": "ne-11263883",
@@ -2668,10 +2772,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025933.jpg?1789448641",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263882": {
    "id": "ne-11263882",
@@ -2683,10 +2787,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025923.jpg?1789448517",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263878": {
    "id": "ne-11263878",
@@ -2698,10 +2802,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025883.jpg?1789447385",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263877": {
    "id": "ne-11263877",
@@ -2713,10 +2817,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025873.jpg?1789438626",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263874": {
    "id": "ne-11263874",
@@ -2728,10 +2832,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025843.jpg?1789438477",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263873": {
    "id": "ne-11263873",
@@ -2743,10 +2847,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025833.jpg?1789438356",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263872": {
    "id": "ne-11263872",
@@ -2758,10 +2862,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025823.jpg?1789438221",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263870": {
    "id": "ne-11263870",
@@ -2773,10 +2877,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025803.jpg?1789437090",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2026-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263859": {
    "id": "ne-11263859",
@@ -2788,7 +2892,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038053.jpg?1789105310",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2803,7 +2907,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038033.jpg?1789105373",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2818,7 +2922,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038023.jpg?1789105030",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08-28",
    "releaseChecked": "2026-12-21"
@@ -2833,7 +2937,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020038003.jpg?1789104973",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2848,7 +2952,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037993.jpg?1789104923",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2863,7 +2967,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037983.jpg?1789102589",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2878,7 +2982,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037973.jpg?1789102540",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2893,7 +2997,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037963.jpg?1789102483",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2908,7 +3012,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037953.jpg?1789102228",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2923,7 +3027,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037943.jpg?1789102167",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -2938,7 +3042,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037903.jpg?1788508228",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -2953,7 +3057,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037893.jpg?1788508186",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -2968,7 +3072,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037883.jpg?1788508030",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -2983,7 +3087,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037873.jpg?1788507972",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -2998,7 +3102,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037843.jpg?1788501296",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3013,7 +3117,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037833.jpg?1788501221",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3028,7 +3132,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037823.jpg?1788501160",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3043,7 +3147,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037813.jpg?1788500751",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3058,7 +3162,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037803.jpg?1788500333",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-05",
    "releaseChecked": "2026-12-21"
@@ -3073,7 +3177,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037793.jpg?1788500247",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3088,7 +3192,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037783.jpg?1788500181",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3103,7 +3207,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037743.jpg?1788500097",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3118,7 +3222,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037733.jpg?1788499687",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3133,7 +3237,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037693.jpg?1788499637",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3148,7 +3252,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037683.jpg?1788499330",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3163,7 +3267,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037673.jpg?1788499264",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3178,7 +3282,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037663.jpg?1788499201",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3193,7 +3297,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037653.jpg?1788499121",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3208,7 +3312,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037643.jpg?1788498341",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3223,7 +3327,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037623.jpg?1788498252",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3238,7 +3342,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037613.jpg?1788498174",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3253,7 +3357,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037603.jpg?1788497291",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3268,7 +3372,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037593.jpg?1788497210",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3283,7 +3387,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037583.jpg?1788497126",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3298,7 +3402,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037573.jpg?1788496686",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3313,7 +3417,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037563.jpg?1788496081",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3328,7 +3432,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037543.jpg?1788495052",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3343,7 +3447,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037533.jpg?1788494922",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-04",
    "releaseChecked": "2026-12-21"
@@ -3358,7 +3462,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037153.jpg?1787290990",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08-11",
    "releaseChecked": "2026-12-21"
@@ -3373,7 +3477,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037143.jpg?1787290934",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08-11",
    "releaseChecked": "2026-12-21"
@@ -3388,7 +3492,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037133.jpg?1787289141",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08-12",
    "releaseChecked": "2026-12-21"
@@ -3403,7 +3507,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037123.jpg?1787289104",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08-12",
    "releaseChecked": "2026-12-21"
@@ -3418,7 +3522,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020037113.jpg?1787289049",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08-12",
    "releaseChecked": "2026-12-21"
@@ -3433,10 +3537,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140020036943.jpg?1785718947",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2024-05-28",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263410": {
    "id": "ne-11263410",
@@ -3448,7 +3552,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000053.jpg?1784158281",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3463,7 +3567,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000043.jpg?1784158255",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3478,7 +3582,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000033.jpg?1784158227",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3493,7 +3597,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000023.jpg?1784158198",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3508,7 +3612,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000013.jpg?1784158174",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3523,7 +3627,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000063.jpg?1784158138",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3538,7 +3642,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000083.jpg?1784158115",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3553,7 +3657,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000093.jpg?1784158084",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3568,7 +3672,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000103.jpg?1784158054",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3583,7 +3687,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2630000000073.jpg?1784158026",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07-14",
    "releaseChecked": "2026-12-21"
@@ -3598,7 +3702,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025763.jpg?1781831401",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
@@ -3613,7 +3717,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025753.jpg?1781831297",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
@@ -3628,7 +3732,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025743.jpg?1781831153",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
@@ -3643,7 +3747,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025733.jpg?1781830973",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2023-02-01",
    "releaseChecked": "2026-12-21"
@@ -3658,7 +3762,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025723.jpg?1781830603",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2024-06-10",
    "releaseChecked": "2026-12-21"
@@ -3673,10 +3777,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025713.jpg?1781830489",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2023-12-22",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263277": {
    "id": "ne-11263277",
@@ -3688,10 +3792,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025703.jpg?1781830046",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2023-12-22",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11263275": {
    "id": "ne-11263275",
@@ -3703,7 +3807,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025683.jpg?1781829787",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2024-01-05",
    "releaseChecked": "2026-12-21"
@@ -3718,7 +3822,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0140010025673.jpg?1781829663",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2024-01-05",
    "releaseChecked": "2026-12-21"
@@ -3733,7 +3837,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2080000000523.jpg?1777002409",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04-24",
    "releaseChecked": "2026-12-21"
@@ -3748,7 +3852,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/2080000000513.jpg?1777002349",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04-24",
    "releaseChecked": "2026-12-21"
@@ -3763,7 +3867,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050036563.jpg?1789101775",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -3778,7 +3882,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050036553.jpg?1789101735",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-11",
    "releaseChecked": "2026-12-21"
@@ -3793,7 +3897,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012033.jpg?1788334966",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09-02",
    "releaseChecked": "2026-12-21"
@@ -3808,7 +3912,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011783.jpg?1768293684",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01-13",
    "releaseChecked": "2026-12-21"
@@ -3823,7 +3927,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011773.jpg?1768293706",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12-18",
    "releaseChecked": "2026-12-21"
@@ -3838,7 +3942,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700060008773.jpg?1766726666",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12-29",
    "releaseChecked": "2026-12-21"
@@ -3853,7 +3957,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700060008763.jpg?1766726694",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12-29",
    "releaseChecked": "2026-12-21"
@@ -3868,10 +3972,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012333.jpg?1763713851",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2025-11-21",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11261278": {
    "id": "ne-11261278",
@@ -3883,10 +3987,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010012343.jpg?1763713655",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2025-11-21",
+   "releaseChecked": "2026-12-28"
   },
   "ne-11261170": {
    "id": "ne-11261170",
@@ -3898,7 +4002,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011703.jpg?1762154306",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11-03",
    "releaseChecked": "2026-12-21"
@@ -3913,7 +4017,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700010011693.jpg?1762154199",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11-03",
    "releaseChecked": "2026-12-21"
@@ -3928,7 +4032,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700030008633.jpg?1757913829",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-09-11",
    "releaseChecked": "2026-12-21"
@@ -3943,10 +4047,10 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700030008623.jpg?1757913601",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
-   "release": "",
-   "releaseChecked": "2026-12-21"
+   "release": "2025-09-15",
+   "releaseChecked": "2026-12-28"
   },
   "ne-3364411": {
    "id": "ne-3364411",
@@ -3958,7 +4062,7 @@
    "img": "https://cdn3-aka.makeshop.co.kr/shopimages/newerashop/0700050021483.jpg?1657000568",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2022-07-01",
    "releaseChecked": "2026-12-21"
@@ -3973,7 +4077,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATRA027150BKS/E7F8F5E5A73B4F6096BFCFB7AD7F7C41.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -3988,7 +4092,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AHDA027150BKS/1325CBB25A3A44A0ACE4BAF993BE8A39.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4003,7 +4107,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTA057150BKS/2F6B79D5DE7C4B4E89B440527BD0B1B4.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4018,7 +4122,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AHDS077107PPS/894FFFD11A084D298E312CBD2EABF921.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4033,7 +4137,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTRA117110PKM/5AB567D3B7ED4A3DADDB1AA2BAF2979D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -4048,7 +4152,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATRD017150CRS/F0C223CDF2094A078B0613C646117D1D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -4063,7 +4167,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTA047150BKS/B1D77EAADE2A4DB08B603F8912021E7A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -4078,7 +4182,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AHDD017150CRS/C3F9C0B720AE4B58BA874DA0919D0B43.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4093,7 +4197,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTD017109MGM/2A9FBA076CDB47F88B8C7D96196E5DF9.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4108,7 +4212,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS077150BKS/15CD354F2DF143C999E0C3FFC4B9D89B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4123,7 +4227,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AJPA227150BKS/E76986BCF42C4D1B85BA4FD99F99B83D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -4138,7 +4242,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3APTD027113BRD/60F4EB1B47014A82BAAAFE627692D440.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4153,7 +4257,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTD017109MGM/FFC386798BA942938CEC15A87B813529.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -4168,7 +4272,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3APTD037109MGM/5CAFDD0D43524F269A35E9F16763888E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4183,7 +4287,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3APTD017150BKS/8910842889B94C72A6F25F1619AA2D1E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4195,10 +4299,10 @@
    "name": "뉴이어 뜨개 양 세미오버핏 반팔 티셔츠 뉴욕양키스",
    "price": 69000,
    "url": "https://www.mlb-korea.com/product-detail/3ATSS2271-50BKS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATSS227150BKS/thnail/5851B839F4894C299FD7F7346B1BD213.png",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3ATSS227150BKS/thnail/3E320DADC0614F519B5905E910417F6A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -4213,7 +4317,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTSS237107IVS/thnail/1F5B17FDF66A4537B93F8A6EAADD4E36.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -4225,10 +4329,10 @@
    "name": "뉴이어 그래픽 양 맨투맨 뉴욕양키스",
    "price": 119000,
    "url": "https://www.mlb-korea.com/product-detail/3AMTS0471-50BKS?category=MBMB01NEW",
-   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS047150BKS/thnail/DA1C5DA3E8BF457B9476B801C9F08DD9.png",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS047150BKS/thnail/519972A53C5E4F95B6893E3FDC53B556.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -4243,7 +4347,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB236650BKS/crop/7621/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -4258,7 +4362,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB656607CRD/thnail/54299525239E4DF0B7DA1E478A90C9E6.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -4273,7 +4377,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB276650BKS/crop/21993/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4288,7 +4392,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB606643BGM/crop/21999/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -4303,7 +4407,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB266607CRD/crop/21987/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -4318,7 +4422,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB736607CRD/crop/20554/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -4333,7 +4437,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB106607CRS/thnail/4F39AA0C90514080AA5D4B081C445CC0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -4348,7 +4452,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FWSB036407LBL/crop/20671/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4363,7 +4467,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB616650BKS/thnail/96EDBED8899542238ED19D468785F788.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4378,7 +4482,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB626643CGM/thnail/AAD2D8F12F944479B5541F7123D65C69.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4393,7 +4497,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB626643CGM/thnail/AAD2D8F12F944479B5541F7123D65C69.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4408,7 +4512,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB386650CGD/thnail/19AFDBE5FF0749EEADE9B1A0A8FFF8BC.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4423,7 +4527,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJV236643NYD/crop/20411/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4438,7 +4542,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB426650BKS/crop/20520/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -4453,7 +4557,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB236607CRD/crop/20498/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4468,7 +4572,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB316609NYD/crop/21998/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -4483,7 +4587,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB616650BKS/thnail/2F6A59EEFCAF4504B09F70D100EC15C9.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -4498,7 +4602,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB726607INS/crop/20548/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4513,7 +4617,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FFDB036643SAL/crop/20571/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -4528,7 +4632,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJBD66650BKS/thnail/4009DC23B9934E419C30DFFA5B37C549.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4543,7 +4647,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3FDJB606643SAP/thnail/547F8935592440ABAC3EA29941BA1F15.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4558,7 +4662,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB916650BKS/thnail/D81E711008984A0CA2D1810CC3E2C0F7.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4569,11 +4673,11 @@
    "category": "여성 신상",
    "name": "베이직 커브 후드 패딩 보스턴 레드삭스",
    "price": 319000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJB6666-43BGD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ADJB6666-43BGD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB666643BGD/thnail/6A3FE8B0073C4DB18F944DB52825077A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4584,11 +4688,11 @@
    "category": "여성 신상",
    "name": "고프코어 립스탑 후드 구스 커브패딩 클리블랜드 가디언스",
    "price": 419000,
-   "url": "https://www.mlb-korea.com/product-detail/3ADJB2466-45SBP?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ADJB2466-45SBP?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB246645SBP/crop/21984/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4614,11 +4718,11 @@
    "category": "여성 신상",
    "name": "베이직 코듀로이 본딩 기모 커브드 와이드 팬츠 보스턴 레드삭스",
    "price": 159000,
-   "url": "https://www.mlb-korea.com/product-detail/3AWPB4166-43CAS?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3AWPB4166-43CAS?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWPB416643CAS/thnail/90312D4061F6477DAB91814DD5E0FF1A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4704,11 +4808,11 @@
    "category": "여성 신상",
    "name": "베이직 플리스 후드집업 뉴욕양키스",
    "price": 169000,
-   "url": "https://www.mlb-korea.com/product-detail/3ATRB0466-50ORD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ATRB0466-50ORD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATRB046650ORD/crop/22269/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4719,11 +4823,11 @@
    "category": "여성 신상",
    "name": "베이직 울블랜드 레귤러핏 등판 그래픽 긴팔 티셔츠 LA다저스",
    "price": 89000,
-   "url": "https://www.mlb-korea.com/product-detail/3ATSB2364-07CGD?category=MBMB01NEW",
+   "url": "https://www.mlb-korea.com/product-detail/3ATSB2364-07CGD?category=MBMB02NEW",
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATSB236407CGD/thnail/19E668D375E447ED9596419C6FB612D7.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4738,7 +4842,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB026444MGS/thnail/167D6B23528A44A39927D7F64062EE2E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4753,7 +4857,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJV816607CRD/thnail/FBCAADFDB023424BB54E283C6A3C3C9D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4768,7 +4872,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB056607BKS/crop/22160/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4783,7 +4887,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATSB216450BKS/thnail/29FCFC9A545A40F7B6BA50F87436BDF9.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4798,7 +4902,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTB046650CRS/thnail/F3A7F0AE58924FEAB781E78AC819C18D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4813,7 +4917,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWPB056643BRP/thnail/BE3794BD03C84650A19F194F02D7B449.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4828,7 +4932,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWPB076650CGD/thnail/61553160155B4963AFA3C1B3A03CBFF7.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4843,7 +4947,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB086650SAL/thnail/53BF13ED6151410980AEC064C5368F91.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4858,7 +4962,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB026646MGS/thnail/CB061440B8A24C0C987FAD44653EACF7.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4873,7 +4977,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3APTB046650BKS/thnail/2170C2EC5FE3408FB5FD16E5767A4537.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4888,7 +4992,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHDB026645BDS/crop/22084/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4903,7 +5007,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMTM016607CRS/crop/22184/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4918,7 +5022,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ATRB016607SBP/crop/22263/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4933,7 +5037,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AFDB016643OLM/crop/22070/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -4948,7 +5052,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHDB076607BKS/crop/7717/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4963,7 +5067,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADVB216644GRS/crop/22065/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4978,7 +5082,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ADJB016650BKS/thnail/36773335509B4F4DACA2C758D7F746FE.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -4993,7 +5097,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AHDB016650BKS/crop/7696/38.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5023,7 +5127,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVBL16N50SAS/thnail/48B04CECE89949BB93A798FBD7592611.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5038,7 +5142,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXL256N50BKL/thnail/D2281758F4904C3CAE932D18ED80E367.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5053,7 +5157,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVBG16N07BLS/thnail/63D551559A764A8DA00303B4B185FFC5.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5068,7 +5172,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBPB16650BKS/thnail/06494180351D440DA099223C984A46EF.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5083,7 +5187,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBMM16643PKD/thnail/E6CF389A9B3A45AF881CE43632E6F861.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5098,7 +5202,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBMM16643PKD/thnail/E6CF389A9B3A45AF881CE43632E6F861.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5113,7 +5217,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBMB16650BGS/thnail/05DB8347C3354EAFA3F6FDC57BAD3286.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5128,7 +5232,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBMB16650BGS/thnail/05DB8347C3354EAFA3F6FDC57BAD3286.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5143,7 +5247,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBPM16650BRS/thnail/0E3AA7A947344322ABC4985C2D594821.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5158,7 +5262,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXBC36N43BRS/thnail/97AC1155269A41758111435D5C28E533.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5173,7 +5277,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXBC26N50GRS/thnail/F722C111D9BA44A697E2028BD99FA507.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5188,7 +5292,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXBC16N50BKS/thnail/15E49034C4FF4A7B89BF0C71AA3415BB.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5203,7 +5307,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXPM26N07SIS/thnail/8A3635DFDA014B3D83EF51D1F622056D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5218,7 +5322,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXPM16N50BKS/thnail/56EDC9A053CB4475809BE8606C73F01A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5233,7 +5337,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBLB16650BGS/thnail/436CC23A5FBD4226B0B72C39480D3A1B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5248,7 +5352,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AWBLM16607BKS/thnail/C2FE127E5C064E918C0024E4045764D0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5263,7 +5367,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASHWC96N50GRL/thnail/A7D57A5955604F33993BD822B32CE3F4.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5278,7 +5382,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVBG26N50BRS/thnail/001C0FF24DA74112AACBBF69A0F53032.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5293,7 +5397,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVBG36N50SIS/thnail/DB1E2ADB478E45D6A6F5B0B34D640502.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5308,7 +5412,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXL116N50BKS/thnail/BB58127427CC425CAE8B11407D89D05D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -5323,7 +5427,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXL136N50BRS/thnail/2214FA0556B441D3929E31A5C2255BB5.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5338,7 +5442,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNCY06N50WHS/thnail/14513EB03E1741EE8DBC0D4691E375AE.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -5353,7 +5457,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXS016N07SBL/thnail/3B271FA3419B4ECBBC9EF58E77CC2017.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -5368,7 +5472,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVS036N07RDS/thnail/F468804FAAAD4C91A14CA0678CFD24DC.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5383,7 +5487,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVS026N50BRS/thnail/4F4DE0EDCC384203BBFF048C3C2F7DF1.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5398,7 +5502,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVSP46N50PKS/thnail/17ECFFB1A0054B36AE9E2391F3357B28.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-12",
    "releaseChecked": "2026-12-21"
@@ -5413,7 +5517,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVSP46N50PKS/thnail/17ECFFB1A0054B36AE9E2391F3357B28.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5428,7 +5532,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXL206N50GRS/thnail/48050A88B20B4D468808D297104C9075.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -5443,7 +5547,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNPS16N50BKS/thnail/89B8D7F265AC4D9CA3D5F19887090A82.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -5458,7 +5562,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNCL16N50WHS/thnail/3C01FD065D1D4821958C52FCAAC1A715.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5473,7 +5577,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVWL26N50BKS/thnail/4A95EC11799746D084414A25686A9C5F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5488,7 +5592,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXL156N50BLD/thnail/75CD9919E4FE40BD999E60CCCF806038.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -5503,7 +5607,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVSP16N50BRS/thnail/E4CE16E54ED94F96B219C2E608CD40F0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -5518,7 +5622,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVTL16N07SIS/thnail/577405CF366241DE8D5737876A80F53B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5533,7 +5637,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACVWL16N07BLL/thnail/B3D6DFB2EBF34D72A35BC4916653935E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -5548,7 +5652,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNWR16N07BLL/thnail/BC8E6A589D9D4F2B9BA2D32979B7BB7E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5563,7 +5667,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNWR16N07BLL/thnail/BC8E6A589D9D4F2B9BA2D32979B7BB7E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5578,7 +5682,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXMJ96N50SIS/thnail/B9F990974B3B442C87C303364BDFA317.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5593,7 +5697,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXM096N50IVS/thnail/69D4974065FA4E7D8EC764BBE4796CCF.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -5608,7 +5712,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASHMC16N07GRL/thnail/9548091DACFB4509AE189581B25AE9D0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -5623,7 +5727,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXM016N50BLD/thnail/988B348A3C8A45BDAD0568A6A9A53E45.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5638,7 +5742,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXC026N50PKS/thnail/9462F2BDD30B4A13A581257F531E0584.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -5653,7 +5757,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXMJS6N50BKS/thnail/840E5738055D45BB86D5C279BD8524BA.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5668,7 +5772,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXMJ76N50WHS/crop/17843/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5683,7 +5787,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXCE26N07SIS/crop/8660/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -5698,7 +5802,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNCR16N07GRL/thnail/825BB9FB41F044189ED9314754A4247A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -5713,7 +5817,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXC016N50WHS/thnail/194BF709CDFF4DF9ABB9AD2AE0E5B27D.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12",
    "releaseChecked": "2026-12-21"
@@ -5728,7 +5832,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXMDM6N50GRS/thnail/A478EC9352BE489EBA399442ADB9C40D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -5743,7 +5847,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNCR26N50OWS/crop/8637/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5758,7 +5862,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNCR26N50OWS/crop/8637/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-08",
    "releaseChecked": "2026-12-21"
@@ -5773,7 +5877,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXSLL6N50BKS/thnail/ECC539CAC0BD4461B9F778992CB9FEE0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -5788,7 +5892,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXCB26N50YES/thnail/E4FDD862B649400EA16EECD79BA01DCA.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12",
    "releaseChecked": "2026-12-21"
@@ -5803,7 +5907,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXCB26N50YES/thnail/E4FDD862B649400EA16EECD79BA01DCA.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12",
    "releaseChecked": "2026-12-21"
@@ -5818,7 +5922,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXCB16N50BKS/crop/8658/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-12",
    "releaseChecked": "2026-12-21"
@@ -5833,7 +5937,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASXDP26N50SIS/crop/8664/170.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -5848,7 +5952,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ARNCS16N50WHS/thnail/EBF99A77A650493F8EE30DF584D2DEFA.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -5863,7 +5967,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3APONY17N07BKS/A5D6C9FDD5524CBBBA9AC820ADFA3669.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -5878,7 +5982,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ACRBT27N50BKS/CE85331AAEEC40B8B7993F961CC066EB.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5893,7 +5997,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ACRBT17N50BKS/E65C253272BC4EC18954C9BF6EF6944D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5908,7 +6012,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ASOCS17N07LDL/thnail/734EB8149CAB453889806CDFACC7B0AD.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -5923,7 +6027,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ASOCS17N07LDL/thnail/734EB8149CAB453889806CDFACC7B0AD.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -5938,7 +6042,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ACRME17N50BKS/thnail/9B7536566AEF4BC89ABDAC09F8918F3D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5953,7 +6057,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ABQCC17N50CRS/thnail/F449C318FA484DC5A2AB8BDF3D55833E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -5968,7 +6072,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3AORBC17N50BKS/thnail/645A8460589B4AD48C6CB4847FB117B2.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -5983,7 +6087,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27N3ABQBS17N50BKS/4BA0C4069621441E9D490B08205CD195.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -5998,7 +6102,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AORMS16N50SAS/thnail/C9134F0FCBA84ACDBD5C5AFE3F96A718.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6013,7 +6117,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AETB026650CAS/thnail/7A48CAEAC7DA4490AA7E64D3E573D07D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6028,7 +6132,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMFB016650GRS/thnail/96DBB9574EA245DDB25CB67665CCC2D9.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6043,7 +6147,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMFB026643PKL/thnail/20D7CDF5A0FB4F0CA0D94690106DCBFD.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6058,7 +6162,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3AMFM016650MGS/thnail/1AEFDC6035864F088CD2ED0F39020880.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6073,7 +6177,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRMS26N50SAS/thnail/D63F9B57D2904FC08BBEBD9C4029ABCF.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6088,7 +6192,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRMS16N43BRD/thnail/56F0AF68306F4B96A5D563B9AA3ECA26.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6103,7 +6207,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOCB36N50CGS/thnail/E66532853A3B4AE691E68875B65184BD.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6118,7 +6222,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ASOHF16650CRS/thnail/7AB1A5A4F25245E085D4D08197A596B7.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6133,7 +6237,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRBM26N43SAL/thnail/B1B293D28CE4485F9C42A1837D4A88EE.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -6148,7 +6252,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRBB16N07LBL/thnail/403E504F8E5745D98022920BED1B61BD.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6163,7 +6267,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOHB56N50CRS/thnail/2FB17F635AC34F48ACB23BF051777734.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6178,7 +6282,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ABQSP16N50BKS/thnail/26D465F705954DC58E322F3C950D1117.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6193,7 +6297,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AORSP26N50BKS/thnail/9D826B7E2B48498489782F9735C590CE.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6208,7 +6312,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETMC16N50IVS/thnail/954E80A50F9A413CADA4D186E9C8991F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6223,7 +6327,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETMC16N50IVS/thnail/954E80A50F9A413CADA4D186E9C8991F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6238,7 +6342,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26F3ASOKF16643CRS/thnail/44294D466B824FAC9F0C7F0F9E6CCA7B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6253,7 +6357,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ABKLS16N50BKS/thnail/883020183B3A4BB182547FFB6E360297.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6268,7 +6372,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRLS16N50BKS/thnail/49911D5C560F4C8A9F5EC09489D4BD9B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6283,7 +6387,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AORBQ16N43CRS/thnail/133FFC0441A242239DC60B74A24A5B04.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6298,7 +6402,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRBQ16N50BKS/thnail/4F6BB1E3E69A4322BD0012095DB71454.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6313,7 +6417,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ACRBQ16N50BKS/thnail/4F6BB1E3E69A4322BD0012095DB71454.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6328,7 +6432,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ABQBQ16N50BKS/thnail/9FEC27F346954FCF8EEDF3858BE3FB38.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6343,7 +6447,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ABQMD36N50BKS/thnail/7671078E01B74C97BAA9CCB2616C4B8F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6358,7 +6462,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ABQVB26N43BGM/crop/15863/42.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -6373,7 +6477,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOCV26N07BKS/thnail/B0A86D4850BE4338A040F7743D985054.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -6388,7 +6492,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETMR16N50MTL/thnail/EAD2EFD1359B45A8879F7EF00858E129.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -6403,7 +6507,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3APOB015N07NYS/thnail/E1C867D62ACE434E8392F772E027D372.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -6418,7 +6522,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOCV16N14ORD/thnail/1E08ECF3DDEB4BCBBD1583AABB6F3704.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -6433,7 +6537,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOCH16N43WHS/thnail/D2E2B49672F24DB4AC2BF2561660716D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -6448,7 +6552,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ASODA15N00MGS/thnail/6ACE10EE6E0C4A55A668D4C29CD2680D.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-05",
    "releaseChecked": "2026-12-21"
@@ -6463,7 +6567,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ASOLS15N00MGS/thnail/004CFC76E40D493F873D8E5449BB7D4C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2025-11",
    "releaseChecked": "2026-12-21"
@@ -6478,7 +6582,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ABQA015N07SBS/thnail/0F4FBFEE1A114910BB2864553C361984.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-03",
    "releaseChecked": "2026-12-21"
@@ -6493,7 +6597,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ABQA015N07SBS/thnail/0F4FBFEE1A114910BB2864553C361984.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-03",
    "releaseChecked": "2026-12-21"
@@ -6508,7 +6612,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOCR16N07WHS/thnail/06A469B92B3B451893173E41468AAD86.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -6523,7 +6627,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOHB26N50BRN/thnail/432A24AA87FE430FB1E71B3DB1D46551.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-03",
    "releaseChecked": "2026-12-21"
@@ -6538,7 +6642,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M25N3ASOMS15N00BKS/thnail/8DA5733A8345467F86E2DE1CDB44386B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6553,7 +6657,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3ASOMD16N43BKS/thnail/3943A90932D34BB6AD946567BEC65072.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -6568,7 +6672,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETPB16N50BGS/CA40B1DD2A014297B5D5D3B201BCAB54.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-03",
    "releaseChecked": "2026-12-21"
@@ -6583,7 +6687,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AORA016N43BRN/crop/16985/42.jpg",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -6598,7 +6702,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETC046N10PKS/thnail/BD2F24DED36E4077AC4C0269488A90D0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-02",
    "releaseChecked": "2026-12-21"
@@ -6613,7 +6717,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETC046N10PKS/thnail/BD2F24DED36E4077AC4C0269488A90D0.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-02",
    "releaseChecked": "2026-12-21"
@@ -6628,7 +6732,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETC026N07SIS/thnail/7B65239F4CCF46FC959569FB7B5F599F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -6643,7 +6747,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETB016N50SIS/thnail/8C5AF45016D94DBE8285CE494E0D8C5A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -6658,7 +6762,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETB076N50SIS/thnail/359DABC70902479491BDA8CE8B8D45D7.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -6673,7 +6777,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M26N3AETB046N00SIS/thnail/D5F4E842F1F448858D653DC8876C799B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6688,7 +6792,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHCR17N50BKS/thnail/7F79DDFDE31F445DBE87C9464A36B6EB.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6703,7 +6807,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHC1B7N50PKS/thnail/6AA55C543358483F8DA58F902B519139.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6718,7 +6822,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHJR17N50WHS/thnail/1E0E9C9D7BE445029425A7078E001504.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6733,7 +6837,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC027N07MTL/thnail/462D9720B1804CDC8E6700A90C26ACF8.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6748,7 +6852,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC057N50NYS/thnail/D07A406811AC49F9BC16F617D12408C5.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6763,7 +6867,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB066N13BRS/thnail/26BA2B7051994790819F93FC7B4C74F3.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-12",
    "releaseChecked": "2026-12-21"
@@ -6778,7 +6882,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB066N13BRS/thnail/26BA2B7051994790819F93FC7B4C74F3.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -6793,7 +6897,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC017N50LDL/thnail/678F7EFDAA434311A61FC88F4222E238.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -6808,7 +6912,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPC037N50SBS/thnail/2B3A748F9FCD4DEF9B62F2CA2B5D9467.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -6823,7 +6927,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASOB187N50PKL/thnail/60C654A402EF4F958F7BAFCAC7459E4F.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6838,7 +6942,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASOB117N00BKS/thnail/FDC5E64324A14A7F9E4CA2BFE7A8DEBC.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6853,7 +6957,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB067N50NYS/thnail/E44DDC7449C74C8184A1563D75FD3F72.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6883,7 +6987,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ASHCR27N50PKS/thnail/75810423E9744A5A9F1B1BDC8C27C380.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6898,7 +7002,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB137N43LDS/thnail/A94DC4680B6643C68B1569AEF9F16063.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6913,7 +7017,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB147N50HPS/thnail/14B0134EBC9A4F7C835C550DB245E9A3.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6928,7 +7032,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACPB116N07BLP/thnail/F28034C5205B4726A21F38752A07AE9A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -6943,7 +7047,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACP1117N07PKD/thnail/756C078F1A444EDA975EB1A03D90B021.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -6958,7 +7062,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FDPB456650BLS/thnail/13C97E96AC8D4946B710F3CBD2D94739.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -6973,7 +7077,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I24N7ACP7704N50IVS/thnail/F430807B6DBD466397D585EC854426F4.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-12",
    "releaseChecked": "2026-12-21"
@@ -6988,7 +7092,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I24N7ACP7704N50IVS/thnail/F430807B6DBD466397D585EC854426F4.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -7003,7 +7107,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I24N7ACP77B4N07SBM/thnail/882EC70B1A23497B8D3DF92D3720A50B.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -7018,7 +7122,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I24N7ACP6604N07SBS/thnail/7D18C4E62E13499B833F4AB7BC469847.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -7033,7 +7137,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I24N7ACP6604N07SBS/thnail/7D18C4E62E13499B833F4AB7BC469847.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -7048,7 +7152,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7FCPB017N50YEL/thnail/D0CAA40D8C7D47BCA588C4CADAD5084C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-10",
    "releaseChecked": "2026-12-21"
@@ -7063,7 +7167,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FBNB246650LDL/thnail/40CFF65107D942F081DD3693ACADFD86.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-11",
    "releaseChecked": "2026-12-21"
@@ -7078,7 +7182,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FBNB256607CRS/thnail/3CB9048F4C384E57A5BD5B2E6C04D716.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -7093,7 +7197,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACRB017N50BKS/thnail/42F0336421B649BF8FC412AFFECF1707.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -7108,7 +7212,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ABKM137N50CRS/thnail/0B1858F30B364FB097F96FF898AB8F84.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-01",
    "releaseChecked": "2026-12-21"
@@ -7123,7 +7227,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ABKM147N50BLM/thnail/FE97D7932C4A487E860953A256542384.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -7138,7 +7242,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7ADJV096650BKS/thnail/52FB40F15A164642BE8D47C0B18883D2.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -7153,7 +7257,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7ADJB086607BRD/thnail/4EC6328EE00648A9B51DA649EA4B7CA9.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -7168,7 +7272,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AS2B186607BLL/thnail/FD8D08CE2A6449DD9ECF781699ADDC0A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -7183,7 +7287,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWBCB86650BKS/thnail/C4F95E90051A4FA29CB165830E961A67.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -7198,7 +7302,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWBJB86650SIS/thnail/C63DE68D132648DBADF888F482C29337.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -7213,7 +7317,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTM056650IVS/thnail/FA3128A66AF14B5997ADFB1AB8234AEA.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -7228,7 +7332,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26N7ACRM106N50BLL/thnail/5C24C73164AA4869913842550AA09134.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-04",
    "releaseChecked": "2026-12-21"
@@ -7243,7 +7347,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7ADJM136650BKS/thnail/8C2857DA83E4420BA0067EA07EBBB7CF.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -7258,7 +7362,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FMTB066450PKL/thnail/E3DBB8E03401486FBD5A4B2BEE0B0357.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -7273,7 +7377,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7FMTB056650BKS/thnail/257152CB72AE49F8B2B123727E875D2A.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -7288,7 +7392,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTB076650NYL/thnail/55A7F2D9D38C4B6ABBA6143DD2C1DA46.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-09",
    "releaseChecked": "2026-12-21"
@@ -7303,7 +7407,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AS2B096650MGD/thnail/07FFAFFD9B4B42B188B48A715B9C1F7E.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -7318,7 +7422,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWBCB96643LDL/thnail/53C0AC07870A40A18E9E49C055E7E32C.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -7333,7 +7437,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWBJB96607BRD/thnail/523B739864D9465F95F31578A03837C3.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-08",
    "releaseChecked": "2026-12-21"
@@ -7348,7 +7452,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWPB176650BKS/thnail/E538401B01354AE9BDF50F8E143DFA78.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -7363,7 +7467,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AWPB206650BKS/thnail/60B89599009941939887EF51BAFAE1DC.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-06",
    "releaseChecked": "2026-12-21"
@@ -7378,7 +7482,7 @@
    "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I26F7AMTB136607MGS/thnail/B5C240A798C84DDBBDDB72121693D012.png",
    "week": "2026-12-21",
    "firstSeen": "2026-12-21",
-   "lastSeen": "2026-12-21",
+   "lastSeen": "2026-12-28",
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
@@ -7397,6 +7501,231 @@
    "baseline": true,
    "release": "2026-07",
    "releaseChecked": "2026-12-21"
+  },
+  "mlb-3fpta0771-09mgm": {
+   "id": "mlb-3fpta0771-09mgm",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 피케 세미와이드 팬츠 뉴욕 메츠",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3FPTA0771-09MGM?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTA077109MGM/7065ADDCA4C547D8A3A0D8D7060BC8D6.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fpta0871-13brd": {
+   "id": "mlb-3fpta0871-13brd",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 골지 스커트 레이어드 플레어 팬츠 샌디에이고 파드리스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FPTA0871-13BRD?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTA087113BRD/9B7FF4BD1DD14EF8957DD2ED643A7296.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fpta0371-50sbs": {
+   "id": "mlb-3fpta0371-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 베이직 스몰로고 레이스 세미와이드 팬츠 뉴욕양키스",
+   "price": 119000,
+   "url": "https://www.mlb-korea.com/product-detail/3FPTA0371-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FPTA037150SBS/ABDF06EAF4B54B9EBE87DEBEC9FB2630.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3apta0371-50bks": {
+   "id": "mlb-3apta0371-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "베이직 양면지 커브드와이드 팬츠 뉴욕양키스",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3APTA0371-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3APTA037150BKS/C64086F79EDC4BED9F7141CCEAAD83B7.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3amts0671-50sbs": {
+   "id": "mlb-3amts0671-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "빈티지 스트릿 그래픽 맨투맨 뉴욕양키스",
+   "price": 109000,
+   "url": "https://www.mlb-korea.com/product-detail/3AMTS0671-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3AMTS067150SBS/E95CADB7629C4EE9A84168E8D7FA2404.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-01",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fmta0371-50sbs": {
+   "id": "mlb-3fmta0371-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 오프숄더 맨투맨 뉴욕양키스",
+   "price": 89000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0371-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA037150SBS/35C7080A196B42EC9D683A8F0AEFA386.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fmta0371-50bks": {
+   "id": "mlb-3fmta0371-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 오프숄더 맨투맨 뉴욕양키스",
+   "price": 89000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0371-50BKS",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA037150SBS/35C7080A196B42EC9D683A8F0AEFA386.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fhda0171-50bks": {
+   "id": "mlb-3fhda0171-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 베이직 슬림핏 후드티 뉴욕양키스",
+   "price": 99000,
+   "url": "https://www.mlb-korea.com/product-detail/3FHDA0171-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FHDA017150BKS/05BC6292F63943528281018DB82993AF.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fmta0571-50bks": {
+   "id": "mlb-3fmta0571-50bks",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 메탈 오프숄더 맨투맨 뉴욕양키스",
+   "price": 99000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0571-50BKS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA057150BKS/C1A511D5CF524FACAEF53D2A4CA73A6A.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-10",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3ftra0571-50sbs": {
+   "id": "mlb-3ftra0571-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 스포티브 골지 슬림핏 후드 집업 뉴욕양키스",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FTRA0571-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTRA057150SBS/651EE0D613734F3A9E701374BCAACA1D.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3ftra0771-09crs": {
+   "id": "mlb-3ftra0771-09crs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 벌룬핏 후드 집업 뉴욕 메츠",
+   "price": 139000,
+   "url": "https://www.mlb-korea.com/product-detail/3FTRA0771-09CRS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FTRA077109CRS/9886B6CC95C24576A9EAA783C0A5550E.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-3fmta0171-50sbs": {
+   "id": "mlb-3fmta0171-50sbs",
+   "brand": "MLB",
+   "category": "여성 신상",
+   "name": "여성 베이직 스몰레터링 브이넥 맨투맨 뉴욕양키스",
+   "price": 89000,
+   "url": "https://www.mlb-korea.com/product-detail/3FMTA0171-50SBS?category=MBMB01NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/M27S3FMTA017150SBS/5421F3AEBDD8435180103CD1719D15C2.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-7aetb017n-43rds": {
+   "id": "mlb-7aetb017n-43rds",
+   "brand": "MLB",
+   "category": "키즈 신상",
+   "name": "시그니처 볼캡 키링 보스턴 레드삭스",
+   "price": 29000,
+   "url": "https://www.mlb-korea.com/product-detail/7AETB017N-43RDS?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7AETB017N43RDS/thnail/6CE2C36ECDD741AFACEEB0A55C120CFF.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-7aetb017n-14bks": {
+   "id": "mlb-7aetb017n-14bks",
+   "brand": "MLB",
+   "category": "키즈 신상",
+   "name": "시그니처 볼캡 키링 보스턴 레드삭스",
+   "price": 29000,
+   "url": "https://www.mlb-korea.com/product-detail/7AETB017N-14BKS",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7AETB017N43RDS/thnail/6CE2C36ECDD741AFACEEB0A55C120CFF.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
+  },
+  "mlb-7acpb057n-50pkl": {
+   "id": "mlb-7acpb057n-50pkl",
+   "brand": "MLB",
+   "category": "키즈 신상",
+   "name": "시그니처 볼캡 뉴욕양키스",
+   "price": 39000,
+   "url": "https://www.mlb-korea.com/product-detail/7ACPB057N-50PKL?category=MBMB06NEW",
+   "img": "https://static-resource.mlb-korea.com/cdn-cgi/image/q=75,w=646,format=auto,fit=scale-down,onerror=redirect/images/goods/ec/I27N7ACPB057N50PKL/thnail/B652726FE656454DB0276E644EC6C73D.png",
+   "week": "2026-12-28",
+   "firstSeen": "2026-12-28",
+   "lastSeen": "2026-12-28",
+   "baseline": false,
+   "release": "2026-11",
+   "releaseChecked": "2026-12-28"
   }
  }
 }
